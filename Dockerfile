@@ -12,6 +12,8 @@ RUN dotnet publish -c Release -o /app/publish
 
 FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS final
 
+LABEL org.opencontainers.image.source="https://github.com/CreCraft-Studios/HunterReborn-Gameserver"
+
 WORKDIR /app
 
 COPY --from=build /app/publish .
