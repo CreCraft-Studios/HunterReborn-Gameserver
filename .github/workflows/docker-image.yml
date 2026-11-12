@@ -8,11 +8,6 @@ jobs:
   build-and-push:
     runs-on: ubuntu-latest
 
-    env:
-      USER: crecraft-studios
-      IMAGE: hunterreborn-gameserver
-      TAG: latest
-
     permissions:
       contents: read
       packages: write
@@ -33,8 +28,8 @@ jobs:
 
       - name: Build
         run: |
-          docker build -t ghcr.io/$USER/$IMAGE:$TAG .
+          docker build -t ghcr.io/${{ github.repository_owner }}/hunterreborn-gameserver:latest .
 
       - name: Push
         run: |
-          docker push ghcr.io/$USER/$IMAGE:$TAG
+          docker push ghcr.io/${{ github.repository_owner }}/hunterreborn-gameserver:latest
