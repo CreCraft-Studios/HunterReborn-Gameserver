@@ -1,0 +1,96 @@
+{
+"localization": {
+    "url": "https://static.thehunter.com/localization/client.blz",
+    "crc32": -1,
+    "languages": [
+      {
+        "index": 0,
+        "name": "en_US"
+      },
+      {
+        "index": 1,
+        "name": "de_DE"
+      },
+      {
+        "index": 2,
+        "name": "es_ES"
+      },
+      {
+        "index": 3,
+        "name": "et_EE"
+      },
+      {
+        "index": 4,
+        "name": "fr_FR"
+      },
+      {
+        "index": 5,
+        "name": "hr_HR"
+      },
+      {
+        "index": 6,
+        "name": "hu_HU"
+      },
+      {
+        "index": 7,
+        "name": "nl_NL"
+      },
+      {
+        "index": 8,
+        "name": "pl_PL"
+      },
+      {
+        "index": 9,
+        "name": "pt_BR"
+      },
+      {
+        "index": 10,
+        "name": "pt_PT"
+      },
+      {
+        "index": 11,
+        "name": "ru_RU"
+      },
+      {
+        "index": 12,
+        "name": "sv_SE"
+      },
+      {
+        "index": 13,
+        "name": "da_DK"
+      },
+      {
+        "index": 14,
+        "name": "cs_CZ"
+      },
+      {
+        "index": 15,
+        "name": "nb_NO"
+      },
+      {
+        "index": 16,
+        "name": "it_IT"
+      },
+      {
+        "index": 17,
+        "name": "fi_FI"
+      },
+      {
+        "index": 18,
+        "name": "tr_TR"
+      },
+      {
+        "index": 19,
+        "name": "sl_SI"
+      },
+      {
+        "index": 20,
+        "name": "ka_KA"
+      },
+      {
+        "index": 21,
+        "name": "ro_RO"
+      }
+    ]
+  }
+}

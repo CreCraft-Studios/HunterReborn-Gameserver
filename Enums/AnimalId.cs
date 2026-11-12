@@ -1,0 +1,63 @@
+﻿namespace CreCraftStudios.HunterReborn.Gameserver.Enums
+{
+    public enum AnimalId {
+        ALPINE_IBEX = 19, //19
+        AMERICAN_BLACK_DUCK = 28, //27
+        ARCTIC_FOX = 23, //22
+        AXIS_DEER = 54, //50
+        BANTENG = 46, //43
+        BIGHORN_SHEEP = 39, //36
+        BISON = 24, //23
+        BLACK_BEAR = 9, //9
+        BLACKTAIL_DEER_NON_TYPICAL = 106, //56
+        BLACKTAIL_DEER_TYPICAL = 6, //6
+        BOBCAT = 43, //40
+        BROWN_BEAR = 13, //13
+        CANADA_GOOSE = 16, //16
+        COTTONTAIL_RABBIT = 17, //17
+        COYOTE = 4, //4
+        DALL_SHEEP = 41, //38
+        EURASIAN_LYNX = 49, //45
+        EUROPEAN_RABBIT = 20, //20
+        FALLOW_DEER = 55, //51
+        FERAL_GOAT = 40, //37
+        FERAL_HOG = 5, //5
+        GADWALL = 29, //28
+        GREY_WOLF = 36, //33
+        GRIZZLY_BEAR = 37, //34
+        MAGPIE_GOOSE = 47, //44
+        MALLARD = 15, //15
+        MOOSE = 8, //8
+        MULE_DEER_NON_TYPICAL = 101, //55
+        MULE_DEER_TYPICAL = 1, //1
+        NORTHERN_PINTAIL = 27, //26
+        PHEASANT = 7, //7
+        POLAR_BEAR = 30, //29
+        PUMA = 52, //48
+        RED_DEER = 12, //12
+        RED_FOX = 14, //14
+        RED_KANGAROO = 21, //21
+        REINDEER = 18, //18
+        ROCK_PTARMIGAN = 34, //31
+        ROCKY_MOUNTAIN_ELK = 38, //35
+        ROE_DEER = 11, //11
+        ROE_BIT = 53, //49
+        ROOSEVELT_ELK = 3, //3
+        RUSA_DEER = 44, //41
+        SAMBAR_DEER = 45, //42
+        SITKA_DEER = 26, //25
+        SNOW_GOOSE = 51, //47
+        SNOWSHOE_HARE = 25, //24
+        TURKEY = 2, //2
+        WATER_BUFFALO = 42, //39
+        WENDIGO = 58, //53
+        WEREWOLF = 50, //46
+        WHITE_TAILED_PTARMIGAN = 35, //32
+        WHITETAIL_DEER_NON_TYPICAL = 100, //54
+        WHITETAIL_DEER_TYPICAL = 0, //0
+        WILD_BOAR = 10, //10
+        WILLOW_PTARMIGAN = 33, //30
+        WOOD_GROUSE = 57, //52
+        NONE =-1
+    }
+}

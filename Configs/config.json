@@ -1,0 +1,18 @@
+{
+    "config": {
+    "domains": {
+      "main": "thehunter.com",
+      "subdomains": {
+        "static": "https://static.thehunter.com/",
+        "avatar": "https://avatar.thehunter.com/"
+      }
+    },
+    "enable_logging": true,
+    "nat": {
+      "pt_server": {
+        "ip": "punchthrough.thehunter.com",
+        "port": 9090
+      }
+    }
+  }
+}

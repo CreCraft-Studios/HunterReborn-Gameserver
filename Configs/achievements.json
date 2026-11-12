@@ -1,0 +1,5055 @@
+{
+"achievements": [
+    {
+      "category": 0,
+      "group": 0,
+      "description": "%d animals harvested in the EHR.",
+      "title": "%d Harvests",
+      "icon_url": "0/0_90.png",
+      "triggers": [
+        50,
+        250,
+        500,
+        1000,
+        2000,
+        4000,
+        8000,
+        16000,
+        32000
+      ],
+      "group_title": "Total",
+      "value": "animal.*.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        50,
+        500,
+        1000,
+        4000
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_TOTAL_",
+      "type": "incremental",
+      "id": 0
+    },
+    {
+      "category": 0,
+      "group": 1,
+      "description": "%d Black Bear harvested in the EHR.",
+      "title": "%d Black Bear",
+      "icon_url": "0/1_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Black Bear",
+      "value": "animal.BLACK_BEAR.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_BLACK_BEAR_",
+      "type": "incremental",
+      "id": 1
+    },
+    {
+      "category": 0,
+      "group": 2,
+      "description": "%d Blacktail Deer harvested in the EHR.",
+      "title": "%d Blacktail Deer",
+      "icon_url": "0/2_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Blacktail Deer",
+      "value": "animal.BLACKTAIL_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_BLACKTAIL_DEER_",
+      "type": "incremental",
+      "id": 2
+    },
+    {
+      "category": 0,
+      "group": 3,
+      "description": "%d Coyote harvested in the EHR.",
+      "title": "%d Coyote",
+      "icon_url": "0/3_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Coyote",
+      "value": "animal.COYOTE.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_COYOTE_",
+      "type": "incremental",
+      "id": 3
+    },
+    {
+      "category": 0,
+      "group": 4,
+      "description": "%d Roosevelt Elk harvested in the EHR.",
+      "title": "%d Roosevelt Elk",
+      "icon_url": "0/4_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Roosevelt Elk",
+      "value": "animal.ROOSEVELT_ELK.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_ROOSEVELT_ELK_",
+      "type": "incremental",
+      "id": 4
+    },
+    {
+      "category": 0,
+      "group": 5,
+      "description": "%d Feral Hog harvested in the EHR.",
+      "title": "%d Feral Hog",
+      "icon_url": "0/5_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Feral Hog",
+      "value": "animal.FERAL_HOG.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_FERAL_HOG_",
+      "type": "incremental",
+      "id": 5
+    },
+    {
+      "category": 0,
+      "group": 6,
+      "description": "%d Mule Deer harvested in the EHR.",
+      "title": "%d Mule Deer",
+      "icon_url": "0/6_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Mule Deer",
+      "value": "animal.MULE_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_MULE_DEER_",
+      "type": "incremental",
+      "id": 6
+    },
+    {
+      "category": 0,
+      "group": 7,
+      "description": "%d Moose harvested in the EHR.",
+      "title": "%d Moose",
+      "icon_url": "0/7_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Moose",
+      "value": "animal.MOOSE.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_MOOSE_",
+      "type": "incremental",
+      "id": 7
+    },
+    {
+      "category": 0,
+      "group": 8,
+      "description": "%d Pheasant harvested in the EHR.",
+      "title": "%d Pheasant",
+      "icon_url": "0/8_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Pheasant",
+      "value": "animal.PHEASANT.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_PHEASANT_",
+      "type": "incremental",
+      "id": 8
+    },
+    {
+      "category": 0,
+      "group": 9,
+      "description": "%d Roe Deer harvested in the EHR.",
+      "title": "%d Roe Deer",
+      "icon_url": "0/9_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Roe Deer",
+      "value": "animal.ROE_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_ROE_DEER_",
+      "type": "incremental",
+      "id": 9
+    },
+    {
+      "category": 0,
+      "group": 10,
+      "description": "%d Turkey harvested in the EHR.",
+      "title": "%d Turkey",
+      "icon_url": "0/10_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Turkey",
+      "value": "animal.TURKEY.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_TURKEY_",
+      "type": "incremental",
+      "id": 10
+    },
+    {
+      "category": 0,
+      "group": 11,
+      "description": "%d Whitetail Deer harvested in the EHR.",
+      "title": "%d Whitetail Deer",
+      "icon_url": "0/11_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Whitetail Deer",
+      "value": "animal.WHITETAIL_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_WHITETAIL_DEER_",
+      "type": "incremental",
+      "id": 11
+    },
+    {
+      "category": 0,
+      "group": 12,
+      "description": "%d Wild Boar harvested in the EHR.",
+      "title": "%d Wild Boar",
+      "icon_url": "0/12_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Wild Boar",
+      "value": "animal.WILD_BOAR.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_WILD_BOAR_",
+      "type": "incremental",
+      "id": 12
+    },
+    {
+      "category": 0,
+      "group": 13,
+      "description": "%d Red Deer harvested in the EHR.",
+      "title": "%d Red Deer",
+      "icon_url": "0/13_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Red Deer",
+      "value": "animal.RED_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_RED_DEER_",
+      "type": "incremental",
+      "id": 28
+    },
+    {
+      "category": 0,
+      "group": 14,
+      "description": "%d Brown Bear harvested in the EHR.",
+      "title": "%d Brown Bear",
+      "icon_url": "0/14_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Brown Bear",
+      "value": "animal.BROWN_BEAR.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_BROWN_BEAR_",
+      "type": "incremental",
+      "id": 33
+    },
+    {
+      "category": 0,
+      "group": 15,
+      "description": "%d Red Fox harvested in the EHR.",
+      "title": "%d Red Fox",
+      "icon_url": "0/15_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Red Fox",
+      "value": "animal.RED_FOX.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_RED_FOX_",
+      "type": "incremental",
+      "id": 34
+    },
+    {
+      "category": 0,
+      "group": 16,
+      "description": "%d Mallard harvested in the EHR.",
+      "title": "%d Mallard",
+      "icon_url": "0/16_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "group_title": "Mallard",
+      "value": "animal.MALLARD.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        1000
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_MALLARD_",
+      "type": "incremental",
+      "id": 44
+    },
+    {
+      "category": 0,
+      "group": 17,
+      "description": "%d Canada Goose harvested in the EHR.",
+      "title": "%d Canada Goose",
+      "icon_url": "0/17_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "group_title": "Canada Goose",
+      "value": "animal.CANADA_GOOSE.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        1000
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_CANADA_GOOSE_",
+      "type": "incremental",
+      "id": 47
+    },
+    {
+      "category": 0,
+      "group": 18,
+      "description": "%d Cottontail Rabbit harvested in the EHR.",
+      "title": "%d Cottontail Rabbit",
+      "icon_url": "0/18_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Cottontail Rabbit",
+      "value": "animal.COTTONTAIL_RABBIT.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_COTTONTAIL_RABBIT_",
+      "type": "incremental",
+      "id": 52
+    },
+    {
+      "category": 0,
+      "group": 19,
+      "description": "%d Reindeer harvested in the EHR.",
+      "title": "%d Reindeer",
+      "icon_url": "0/19_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Reindeer",
+      "value": "animal.REINDEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_REINDEER_",
+      "type": "incremental",
+      "id": 58
+    },
+    {
+      "category": 0,
+      "group": 20,
+      "description": "%d Alpine Ibex harvested in the EHR.",
+      "title": "%d Alpine Ibex",
+      "icon_url": "0/20_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Alpine Ibex",
+      "value": "animal.ALPINE_IBEX.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_ALPINE_IBEX_",
+      "type": "incremental",
+      "id": 60
+    },
+    {
+      "category": 0,
+      "group": 21,
+      "description": "%d European Rabbit harvested in the EHR.",
+      "title": "%d European Rabbit",
+      "icon_url": "0/21_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "European Rabbit",
+      "value": "animal.EUROPEAN_RABBIT.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_EUROPEAN_RABBIT_",
+      "type": "incremental",
+      "id": 66
+    },
+    {
+      "category": 0,
+      "group": 22,
+      "description": "%d Red Kangaroo harvested in the EHR.",
+      "title": "%d Red Kangaroo",
+      "icon_url": "0/22_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Red Kangaroo",
+      "value": "animal.RED_KANGAROO.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_RED_KANGAROO_",
+      "type": "incremental",
+      "id": 69
+    },
+    {
+      "category": 0,
+      "group": 24,
+      "description": "%d Arctic Fox harvested in the EHR.",
+      "title": "%d Arctic Fox",
+      "icon_url": "0/24_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Arctic Fox",
+      "value": "animal.ARCTIC_FOX.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_ARCTIC_FOX_",
+      "type": "incremental",
+      "id": 75
+    },
+    {
+      "category": 0,
+      "group": 25,
+      "description": "%d Snowshoe Hare harvested in the EHR.",
+      "title": "%d Snowshoe Hare",
+      "icon_url": "0/25_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Snowshoe Hare",
+      "value": "animal.SNOWSHOE_HARE.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_SNOWSHOE_HARE_",
+      "type": "incremental",
+      "id": 76
+    },
+    {
+      "category": 0,
+      "group": 26,
+      "description": "%d Bison harvested in the EHR.",
+      "title": "%d Bison",
+      "icon_url": "0/26_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Bison",
+      "value": "animal.BISON.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_BISON_",
+      "type": "incremental",
+      "id": 77
+    },
+    {
+      "category": 0,
+      "group": 27,
+      "description": "%d Sitka Deer harvested in the EHR.",
+      "title": "%d Sitka Deer",
+      "icon_url": "0/27_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Sitka Deer",
+      "value": "animal.SITKA_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_SITKA_DEER_",
+      "type": "incremental",
+      "id": 78
+    },
+    {
+      "category": 0,
+      "group": 28,
+      "description": "%d Northern Pintail harvested in the EHR.",
+      "title": "%d Northern Pintail",
+      "icon_url": "0/28_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "group_title": "Northern Pintail",
+      "value": "animal.PINTAIL.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_PINTAIL_",
+      "type": "incremental",
+      "id": 81
+    },
+    {
+      "category": 0,
+      "group": 29,
+      "description": "%d Gadwall harvested in the EHR.",
+      "title": "%d Gadwall",
+      "icon_url": "0/29_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "group_title": "Gadwall",
+      "value": "animal.GADWALL.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_GADWALL_",
+      "type": "incremental",
+      "id": 82
+    },
+    {
+      "category": 0,
+      "group": 30,
+      "description": "%d American Black Duck harvested in the EHR.",
+      "title": "%d American Black Duck",
+      "icon_url": "0/30_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "group_title": "American Black Duck",
+      "value": "animal.AMERICAN_BLACK_DUCK.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        1000
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_AMERICAN_BLACK_DUCK_",
+      "type": "incremental",
+      "id": 83
+    },
+    {
+      "category": 0,
+      "group": 31,
+      "description": "%d Willow Ptarmigan harvested in the EHR.",
+      "title": "%d Willow Ptarmigan",
+      "icon_url": "0/31_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Willow Ptarmigan",
+      "value": "animal.PTARMIGAN_WILLOW.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_PTARMIGAN_WILLOW_",
+      "type": "incremental",
+      "id": 106
+    },
+    {
+      "category": 0,
+      "group": 32,
+      "description": "%d Rock Ptarmigan harvested in the EHR.",
+      "title": "%d Rock Ptarmigan",
+      "icon_url": "0/32_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Rock Ptarmigan",
+      "value": "animal.PTARMIGAN_ROCK.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_PTARMIGAN_ROCK_",
+      "type": "incremental",
+      "id": 107
+    },
+    {
+      "category": 0,
+      "group": 33,
+      "description": "%d Polar Bear harvested in the EHR.",
+      "title": "%d Polar Bear",
+      "icon_url": "0/33_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Polar Bear",
+      "value": "animal.POLAR_BEAR.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_POLAR_BEAR_",
+      "type": "incremental",
+      "id": 108
+    },
+    {
+      "category": 0,
+      "group": 34,
+      "description": "%d White-tailed Ptarmigan harvested in the EHR.",
+      "title": "%d White-tailed Ptarmigan",
+      "icon_url": "0/34_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "White-tailed Ptarmigan",
+      "value": "animal.PTARMIGAN_WHITE_TAILED.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_PTARMIGAN_WHITE_TAILED_",
+      "type": "incremental",
+      "id": 109
+    },
+    {
+      "category": 0,
+      "group": 35,
+      "description": "%d Grizzly Bear harvested in the EHR.",
+      "title": "%d Grizzly Bear",
+      "icon_url": "0/35_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Grizzly Bear",
+      "value": "animal.GRIZZLY_BEAR.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_GRIZZLY_BEAR_",
+      "type": "incremental",
+      "id": 110
+    },
+    {
+      "category": 0,
+      "group": 36,
+      "description": "%d Bighorn Sheep harvested in the EHR.",
+      "title": "%d Bighorn Sheep",
+      "icon_url": "0/36_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Bighorn Sheep",
+      "value": "animal.BIGHORN_SHEEP.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_BIGHORN_SHEEP_",
+      "type": "incremental",
+      "id": 111
+    },
+    {
+      "category": 0,
+      "group": 37,
+      "description": "%d Rocky Mountain Elk harvested in the EHR.",
+      "title": "%d Rocky Mountain Elk",
+      "icon_url": "0/37_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Rocky Mountain Elk",
+      "value": "animal.ROCKY_MOUNTAIN_ELK.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_ROCKY_MOUNTAIN_ELK_",
+      "type": "incremental",
+      "id": 112
+    },
+    {
+      "category": 0,
+      "group": 38,
+      "description": "%d Grey Wolf harvested in the EHR.",
+      "title": "%d Grey Wolf",
+      "icon_url": "0/38_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Grey Wolf",
+      "value": "animal.WOLF.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_WOLF_",
+      "type": "incremental",
+      "id": 113
+    },
+    {
+      "category": 0,
+      "group": 78,
+      "description": "%d Feral Goat harvested in the EHR.",
+      "title": "%d Feral Goat",
+      "icon_url": "0/39_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Feral Goat",
+      "value": "animal.FERAL_GOAT.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_FERAL_GOAT_",
+      "type": "incremental",
+      "id": 120
+    },
+    {
+      "category": 0,
+      "group": 81,
+      "description": "%d Dall Sheep harvested in the EHR.",
+      "title": "%d Dall Sheep",
+      "icon_url": "0/40_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Dall Sheep",
+      "value": "animal.DALL_SHEEP.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_DALL_SHEEP_",
+      "type": "incremental",
+      "id": 122
+    },
+    {
+      "category": 0,
+      "group": 87,
+      "description": "%d Bobcat harvested in the EHR.",
+      "title": "%d Bobcat",
+      "icon_url": "0/43_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Bobcat",
+      "value": "animal.BOBCAT.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_BOBCAT_",
+      "type": "incremental",
+      "id": 130
+    },
+    {
+      "category": 0,
+      "group": 92,
+      "description": "%d Water Buffalo harvested in the EHR.",
+      "title": "%d Water Buffalo",
+      "icon_url": "0/41_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Water Buffalo",
+      "value": "animal.WATER_BUFFALO.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_WATER_BUFFALO_",
+      "type": "incremental",
+      "id": 134
+    },
+    {
+      "category": 0,
+      "group": 93,
+      "description": "%d Sambar Deer harvested in the EHR.",
+      "title": "%d Sambar Deer",
+      "icon_url": "0/44_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Sambar Deer",
+      "value": "animal.SAMBAR_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_SAMBAR_DEER_",
+      "type": "incremental",
+      "id": 135
+    },
+    {
+      "category": 0,
+      "group": 94,
+      "description": "%d Rusa Deer harvested in the EHR.",
+      "title": "%d Rusa Deer",
+      "icon_url": "0/42_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Rusa Deer",
+      "value": "animal.RUSA_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_RUSA_DEER_",
+      "type": "incremental",
+      "id": 136
+    },
+    {
+      "category": 0,
+      "group": 95,
+      "description": "%d Banteng harvested in the EHR.",
+      "title": "%d Banteng",
+      "icon_url": "0/45_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Banteng",
+      "value": "animal.BANTENG.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_BANTENG_",
+      "type": "incremental",
+      "id": 137
+    },
+    {
+      "category": 0,
+      "group": 100,
+      "description": "%d Magpie Goose harvested in the EHR.",
+      "title": "%d Magpie Gooose",
+      "icon_url": "0/46_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "group_title": "Magpie Goose",
+      "value": "animal.MAGPIE_GOOSE.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        1000
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_MAGPIE_GOOSE_",
+      "type": "incremental",
+      "id": 142
+    },
+    {
+      "category": 0,
+      "group": 105,
+      "description": "%d Eurasian Lynx harvested in the EHR.",
+      "title": "%d Eurasian Lynx",
+      "icon_url": "0/49_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Eurasian Lynx",
+      "value": "animal.LYNX_EURASIAN.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_LYNX_EURASIAN_",
+      "type": "incremental",
+      "id": 147
+    },
+    {
+      "category": 0,
+      "group": 122,
+      "description": "%d Snow Goose harvested in the EHR.",
+      "title": "%d Snow Goose",
+      "icon_url": "0/50_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "group_title": "Snow Goose",
+      "value": "animal.SNOW_GOOSE.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        1000
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_SNOW_GOOSE_",
+      "type": "incremental",
+      "id": 164
+    },
+    {
+      "category": 0,
+      "group": 123,
+      "description": "%d Puma harvested in the EHR.",
+      "title": "%d Puma",
+      "icon_url": "0/52_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Puma",
+      "value": "animal.PUMA.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_PUMA_",
+      "type": "incremental",
+      "id": 168
+    },
+    {
+      "category": 0,
+      "group": 132,
+      "description": "%d Axis Deer harvested in the EHR.",
+      "title": "%d Axis Deer",
+      "icon_url": "0/54_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Axis Deer",
+      "value": "animal.AXIS_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_AXIS_DEER_",
+      "type": "incremental",
+      "id": 175
+    },
+    {
+      "category": 0,
+      "group": 133,
+      "description": "%d Fallow Deer harvested in the EHR.",
+      "title": "%d Fallow Deer",
+      "icon_url": "0/55_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Fallow Deer",
+      "value": "animal.FALLOW_DEER.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_FALLOW_DEER_",
+      "type": "incremental",
+      "id": 176
+    },
+    {
+      "category": 0,
+      "group": 135,
+      "description": "%d Wood Grouse harvested in the EHR.",
+      "title": "%d Wood Grouse",
+      "icon_url": "0/57_90.png",
+      "triggers": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Wood Grouse",
+      "value": "animal.WOOD_GROUSE.ethical_kills",
+      "category_title": "Animals",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "ANIMAL_WOOD_GROUSE_",
+      "type": "incremental",
+      "id": 178
+    },
+    {
+      "category": 1,
+      "group": 0,
+      "description": "%d .357 Revolver (Black) harvests in the EHR.",
+      "title": "%d .357 Revolver (Black) Harvests",
+      "icon_url": "1/0_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".357 Revolver (Black)",
+      "value": "weapon.MAGNUM.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_MAGNUM_",
+      "type": "incremental",
+      "id": 13
+    },
+    {
+      "category": 1,
+      "group": 1,
+      "description": "%d .44 Magnum Revolver (Silver) harvests in the EHR.",
+      "title": "%d .44 Magnum Revolver (Silver) Harvests",
+      "icon_url": "1/1_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".44 Magnum Revolver (Silver)",
+      "value": "weapon.REM_REVOLVER.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_REM_REVOLVER_",
+      "type": "incremental",
+      "id": 14
+    },
+    {
+      "category": 1,
+      "group": 2,
+      "description": "%d .243 Bolt Action Rifle (Wood) harvests in the EHR.",
+      "title": "%d .243 Bolt Action Rifle (Wood) Harvests",
+      "icon_url": "1/2_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".243 Bolt Action Rifle (Wood)",
+      "value": "weapon.WIN_BOLT_ACTION_RIFLE.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_WIN_BOLT_ACTION_RIFLE_",
+      "type": "incremental",
+      "id": 15
+    },
+    {
+      "category": 1,
+      "group": 3,
+      "description": "%d .270 Bolt Action Rifle (Wood) harvests in the EHR.",
+      "title": "%d .270 Bolt Action Rifle (Wood) Harvests",
+      "icon_url": "1/3_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".270 Bolt Action Rifle (Wood)",
+      "value": "weapon.WIN_BOLT_270_RIFLE.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_WIN_BOLT_270_RIFLE_",
+      "type": "incremental",
+      "id": 16
+    },
+    {
+      "category": 1,
+      "group": 4,
+      "description": "%d .300 Bolt Action Rifle (Composite) harvests in the EHR.",
+      "title": "%d .300 Bolt Action Rifle (Composite) Harvests",
+      "icon_url": "1/4_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".300 Bolt Action Rifle (Composite)",
+      "value": "weapon.BOLT_ACTION_RIFLE.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_",
+      "type": "incremental",
+      "id": 17
+    },
+    {
+      "category": 1,
+      "group": 5,
+      "description": "%d .30-06 Lever Action Rifle (Classic) harvests in the EHR.",
+      "title": "%d .30-06 Lever Action Rifle (Classic) Harvests",
+      "icon_url": "1/5_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-06 Lever Action Rifle (Classic)",
+      "value": "weapon.LEVER_ACTION_RIFLE.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_RIFLE_",
+      "type": "incremental",
+      "id": 18
+    },
+    {
+      "category": 1,
+      "group": 6,
+      "description": "%d .308 Anschütz 1780 D FL Bolt Action Rifle (Heartwood) harvests in the EHR.",
+      "title": "%d .308 Anschütz 1780 D FL Bolt Action Rifle (Heartwood) Harvests",
+      "icon_url": "1/6_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".308 Anschütz 1780 D FL Bolt Action Rifle (Heartwood)",
+      "value": "weapon.BOLT_ACTION_RIFLE_ANSCHUTZ.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_ANSCHUTZ_",
+      "type": "incremental",
+      "id": 19
+    },
+    {
+      "category": 1,
+      "group": 7,
+      "description": "%d 12 GA Pump Action (Wood) harvests in the EHR.",
+      "title": "%d 12 GA Pump Action (Wood) Harvests",
+      "icon_url": "1/7_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Pump Action Shotgun (Wood)",
+      "value": "weapon.PUMP_ACTION_SHOTGUN.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_PUMP_ACTION_SHOTGUN_",
+      "type": "incremental",
+      "id": 20
+    },
+    {
+      "category": 1,
+      "group": 8,
+      "description": "%d 12 GA Side-by-Side (Wood) harvests in the EHR.",
+      "title": "%d 12 GA Side-by-Side (Wood) Harvests",
+      "icon_url": "1/8_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Side-by-Side (Wood)",
+      "value": "weapon.SIDE_BY_SIDE_SHOTGUN.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SIDE_BY_SIDE_SHOTGUN_",
+      "type": "incremental",
+      "id": 21
+    },
+    {
+      "category": 1,
+      "group": 9,
+      "description": "%d Compound Bow \"Snakebite\" (Forest Camo) harvests in the EHR.",
+      "title": "%d \"Snakebite\" (Forest Camo) Harvests",
+      "icon_url": "1/9_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Snakebite\" (Forest Camo)",
+      "value": "weapon.HUNTING_BOW.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_HUNTING_BOW_",
+      "type": "incremental",
+      "id": 22
+    },
+    {
+      "category": 1,
+      "group": 10,
+      "description": "%d Recurve Bow (Modern) harvests in the EHR.",
+      "title": "%d Recurve Bow (Modern) Harvests",
+      "icon_url": "1/10_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Recurve Bow (Modern)",
+      "value": "weapon.RECURVE_BOW_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_RECURVE_BOW_01_",
+      "type": "incremental",
+      "id": 23
+    },
+    {
+      "category": 1,
+      "group": 11,
+      "description": "%d TenPoint Crossbow (Camo) harvests in the EHR.",
+      "title": "%d TenPoint Crossbow (Camo) Harvests",
+      "icon_url": "1/11_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "TenPoint Crossbow (Camo)",
+      "value": "weapon.CROSSBOW_CARBON_FUSION.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CROSSBOW_CARBON_FUSION_",
+      "type": "incremental",
+      "id": 24
+    },
+    {
+      "category": 1,
+      "group": 12,
+      "description": "%d 8x57 IS Anschütz 1780 D FL Bolt Action Rifle (SOFT-Grip Wood Orange) harvests in the EHR.",
+      "title": "%d 8x57 IS 8x57 IS Anschütz 1780 D FL Bolt Action Rifle (SOFT-Grip Wood Orange) Harvests",
+      "icon_url": "1/12_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "8x57 IS Anschütz 1780 D FL Bolt Action Rifle (SOFT-Grip Wood Orange)",
+      "value": "weapon.BOLT_ACTION_RIFLE_ANSCHUTZ_8X57.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_ANSCHUTZ_8X57_",
+      "type": "incremental",
+      "id": 27
+    },
+    {
+      "category": 1,
+      "group": 13,
+      "description": "%d .50 Cap Lock Muzzleloader (Classic) harvests in the EHR.",
+      "title": "%d .50 Cap Lock Muzzleloader (Classic) Harvests",
+      "icon_url": "1/13_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".50 Cap Lock Muzzleloader (Classic)",
+      "value": "weapon.CAP_LOCK_MUZZLELOADER_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CAP_LOCK_MUZZLELOADER_01_",
+      "type": "incremental",
+      "id": 29
+    },
+    {
+      "category": 1,
+      "group": 14,
+      "description": "%d Compound Bow \"Parker Python\" (Camo) harvests in the EHR.",
+      "title": "%d Parker Python (Camo) Harvests",
+      "icon_url": "1/14_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Parker Python\" (Camo)",
+      "value": "weapon.COMPOUND_BOW_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMPOUND_BOW_02_",
+      "type": "incremental",
+      "id": 30
+    },
+    {
+      "category": 1,
+      "group": 15,
+      "description": "%d 9.3x62 Anschütz 1780 D FL Bolt Action Rifle (SOFT-Grip Wood Green) harvests in the EHR.",
+      "title": "%d 9.3x62 Anschütz 1780 D FL Bolt Action Rifle (SOFT-Grip Wood Green) Harvests",
+      "icon_url": "1/15_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "9.3x62 Anschütz 1780 D FL Bolt Action Rifle (SOFT-Grip Wood Green)",
+      "value": "weapon.BOLT_ACTION_RIFLE_ANSCHUTZ_93X62.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_ANSCHUTZ_93X62_",
+      "type": "incremental",
+      "id": 31
+    },
+    {
+      "category": 1,
+      "group": 16,
+      "description": "%d 12 GA Side-by-Side (Engraved) harvests in the EHR.",
+      "title": "%d 12 GA Side-by-Side (Engraved) Harvests",
+      "icon_url": "1/16_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Side-by-Side (Engraved)",
+      "value": "weapon.SIDE_BY_SIDE_SHOTGUN_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SIDE_BY_SIDE_SHOTGUN_02_",
+      "type": "incremental",
+      "id": 32
+    },
+    {
+      "category": 1,
+      "group": 17,
+      "description": "%d .223 Bolt-Action Rifle (Marble) harvests in the EHR.",
+      "title": "%d .223 Bolt-Action Rifle (Marble) Harvests",
+      "icon_url": "1/17_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".223 Bolt-Action Rifle (Marble)",
+      "value": "weapon.BOLT_ACTION_RIFLE_223_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_223_01_",
+      "type": "incremental",
+      "id": 35
+    },
+    {
+      "category": 1,
+      "group": 18,
+      "description": "%d .223 Bolt-Action Rifle (Wood) harvests in the EHR.",
+      "title": "%d .223 Bolt-Action Rifle (Wood) Harvests",
+      "icon_url": "1/18_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".223 Bolt-Action Rifle (Wood)",
+      "value": "weapon.BOLT_ACTION_RIFLE_223_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_223_02_",
+      "type": "incremental",
+      "id": 36
+    },
+    {
+      "category": 1,
+      "group": 19,
+      "description": "%d 12 GA Blaser F3 Game O/U Shotgun (Standard) harvests in the EHR.",
+      "title": "%d 12 GA Blaser F3 Game O/U Shotgun (Standard) Harvests",
+      "icon_url": "1/19_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Blaser F3 Game O/U Shotgun (Standard)",
+      "value": "weapon.OVER_AND_UNDER_SHOTGUN_BLASER_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_SHOTGUN_BLASER_01_",
+      "type": "incremental",
+      "id": 37
+    },
+    {
+      "category": 1,
+      "group": 20,
+      "description": "%d 12 GA Blaser F3 Game O/U Shotgun (Custom Grade V) harvests in the EHR.",
+      "title": "%d 12 GA Blaser F3 Game O/U Shotgun (Custom Grade V) Harvests",
+      "icon_url": "1/20_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Blaser F3 Game O/U Shotgun (Custom Grade V)",
+      "value": "weapon.OVER_AND_UNDER_SHOTGUN_BLASER_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_SHOTGUN_BLASER_02_",
+      "type": "incremental",
+      "id": 38
+    },
+    {
+      "category": 1,
+      "group": 21,
+      "description": "%d 9.3x62 Anschütz 1780 D FL Bolt Action Rifle (Engraved) harvests in the EHR.",
+      "title": "%d 9.3x62 Anschütz 1780 D FL Bolt Action Rifle (Engraved) Harvests",
+      "icon_url": "1/21_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "9.3x62 Anschütz 1780 D FL Bolt Action Rifle (Engraved)",
+      "value": "weapon.BOLT_ACTION_RIFLE_ANSCHUTZ_93X62_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_ANSCHUTZ_93X62_02_",
+      "type": "incremental",
+      "id": 39
+    },
+    {
+      "category": 1,
+      "group": 22,
+      "description": "%d .308 \"Rival\" Handgun (Black) harvests in the EHR.",
+      "title": "%d .308 \"Rival\" Handgun (Black) Harvests",
+      "icon_url": "1/22_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".308 \"Rival\" Handgun (Black)",
+      "value": "weapon.SINGLE_SHOT_HANDGUN_308_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SINGLE_SHOT_HANDGUN_308_01_",
+      "type": "incremental",
+      "id": 40
+    },
+    {
+      "category": 1,
+      "group": 23,
+      "description": "%d 6.5x55 Blaser R8 Bolt Action Rifle (Standard) harvests in the EHR.",
+      "title": "%d 6.5x55 Blaser R8 Bolt Action Rifle (Standard) Harvests",
+      "icon_url": "1/23_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "6.5x55 Blaser R8 Bolt Action Rifle (Standard)",
+      "value": "weapon.BOLT_ACTION_RIFLE_BLASER_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_BLASER_01_",
+      "type": "incremental",
+      "id": 41
+    },
+    {
+      "category": 1,
+      "group": 24,
+      "description": "%d .44 Magnum Revolver (Custom) harvests in the EHR.",
+      "title": "%d .44 Magnum Revolver (Custom) Harvests",
+      "icon_url": "1/24_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".44 Magnum Revolver (Custom)",
+      "value": "weapon.REVOLVER_44_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_REVOLVER_44_01_",
+      "type": "incremental",
+      "id": 42
+    },
+    {
+      "category": 1,
+      "group": 25,
+      "description": "%d Longbow (Classic) harvests in the EHR.",
+      "title": "%d Longbow (Classic) Harvests",
+      "icon_url": "1/25_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Longbow (Classic)",
+      "value": "weapon.LONGBOW_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LONGBOW_01_",
+      "type": "incremental",
+      "id": 43
+    },
+    {
+      "category": 1,
+      "group": 26,
+      "description": "%d 12 GA Single Shot Shotgun (Wood) harvests in the EHR.",
+      "title": "%d 12 GA Single Shot Shotgun (Wood) Harvests",
+      "icon_url": "1/26_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Single Shot Shotgun (Wood)",
+      "value": "weapon.SINGLE_SHOT_SHOTGUN_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SINGLE_SHOT_SHOTGUN_01_",
+      "type": "incremental",
+      "id": 45
+    },
+    {
+      "category": 1,
+      "group": 27,
+      "description": "%d 20 GA Semi-Automatic Shotgun (Swamp Camo) harvests in the EHR.",
+      "title": "%d 20 GA Semi-Automatic Shotgun (Swamp Camo) Harvests",
+      "icon_url": "1/27_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "20 GA Semi-Automatic Shotgun (Swamp Camo)",
+      "value": "weapon.SEMI_AUTOMATIC_SHOTGUN_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SEMI_AUTOMATIC_SHOTGUN_01_",
+      "type": "incremental",
+      "id": 46
+    },
+    {
+      "category": 1,
+      "group": 28,
+      "description": "%d .357 Revolver (First Lady) harvests in the EHR.",
+      "title": "%d .357 Revolver (First Lady) Harvests",
+      "icon_url": "1/28_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".357 Revolver (First Lady)",
+      "value": "weapon.MAGNUM_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_MAGNUM_02_",
+      "type": "incremental",
+      "id": 48
+    },
+    {
+      "category": 1,
+      "group": 29,
+      "description": "%d 8x57 K98k Bolt Action Rifle (Classic) harvests in the EHR.",
+      "title": "%d 8x57 K98k Bolt Action Rifle (Classic) Harvests",
+      "icon_url": "1/29_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "8x57 K98k Bolt Action Rifle (Classic)",
+      "value": "weapon.BOLT_ACTION_RIFLE_98K_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_98K_01_",
+      "type": "incremental",
+      "id": 49
+    },
+    {
+      "category": 1,
+      "group": 30,
+      "description": "%d .300 Bolt Action Rifle (Carbon) harvests in the EHR.",
+      "title": "%d .300 Bolt Action Rifle (Carbon) Harvests",
+      "icon_url": "1/30_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".300 Bolt Action Rifle (Carbon)",
+      "value": "weapon.BOLT_ACTION_RIFLE_300_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_300_02_",
+      "type": "incremental",
+      "id": 50
+    },
+    {
+      "category": 1,
+      "group": 31,
+      "description": "%d .30-30 Lever Action Rifle (Liberator) harvests in the EHR.",
+      "title": "%d .30-30 Lever Action (Liberator) Rifle Harvests",
+      "icon_url": "1/31_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-30 Lever Action Rifle (Liberator)",
+      "value": "weapon.LEVER_ACTION_RIFLE_3030_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_RIFLE_3030_01_",
+      "type": "incremental",
+      "id": 51
+    },
+    {
+      "category": 1,
+      "group": 32,
+      "description": "%d .22 Air Rifle (Huginn) harvests in the EHR.",
+      "title": "%d .22 Air Rifle (Huginn) Harvests",
+      "icon_url": "1/32_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".22 Air Rifle (Huginn)",
+      "value": "weapon.AIR_RIFLE_22_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_AIR_RIFLE_22_01_",
+      "type": "incremental",
+      "id": 53
+    },
+    {
+      "category": 1,
+      "group": 33,
+      "description": "%d .50 Inline Muzzleloader (Forest Green) harvests in the EHR.",
+      "title": "%d .50 Inline Muzzleloader (Forest Green) Harvests",
+      "icon_url": "1/33_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".50 Inline Muzzleloader (Forest Green)",
+      "value": "weapon.INLINE_MUZZLELOADER_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_INLINE_MUZZLELOADER_01_",
+      "type": "incremental",
+      "id": 54
+    },
+    {
+      "category": 1,
+      "group": 34,
+      "description": "%d .454 Revolver (El Toro) harvests in the EHR.",
+      "title": "%d .454 Revolver (El Toro) Harvests",
+      "icon_url": "1/34_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".454 Revolver (El Toro)",
+      "value": "weapon.REVOLVER_454_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_REVOLVER_454_01_",
+      "type": "incremental",
+      "id": 55
+    },
+    {
+      "category": 1,
+      "group": 35,
+      "description": "%d .30-30 Lever Action Rifle (Lone Star) harvests in the EHR.",
+      "title": "%d .30-30 Lever Action Rifle (Lone Star) Harvests",
+      "icon_url": "1/35_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-30 Lever Action Rifle (Lone Star)",
+      "value": "weapon.LEVER_ACTION_RIFLE_3030_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_RIFLE_3030_02_",
+      "type": "incremental",
+      "id": 56
+    },
+    {
+      "category": 1,
+      "group": 36,
+      "description": "%d 7mm Bullpup Rifle (Raptor) harvests in the EHR.",
+      "title": "%d 7mm Bullpup Rifle (Raptor) Harvests",
+      "icon_url": "1/36_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7mm Bullpup Rifle (Raptor)",
+      "value": "weapon.BULLPUP_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BULLPUP_01_",
+      "type": "incremental",
+      "id": 57
+    },
+    {
+      "category": 1,
+      "group": 37,
+      "description": "%d .308 \"Highwayman\" Handgun (Engraved) harvests in the EHR.",
+      "title": "%d .308 \"Highwayman\" Handgun (Engraved) Harvests",
+      "icon_url": "1/37_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".308 \"Highwayman\" Handgun (Engraved)",
+      "value": "weapon.SINGLE_SHOT_HANDGUN_308_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SINGLE_SHOT_HANDGUN_308_02_",
+      "type": "incremental",
+      "id": 59
+    },
+    {
+      "category": 1,
+      "group": 38,
+      "description": "%d .22 Hunting Pistol (Grasshopper) harvests in the EHR.",
+      "title": "%d .22 Hunting Pistol (Grasshopper) Harvests",
+      "icon_url": "1/38_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".22 Hunting Pistol (Grasshopper)",
+      "value": "weapon.HUNTING_PISTOL_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_HUNTING_PISTOL_01_",
+      "type": "incremental",
+      "id": 61
+    },
+    {
+      "category": 1,
+      "group": 39,
+      "description": "%d 7mm Magnum Break Action Rifle (Stambecco) harvests in the EHR.",
+      "title": "%d 7mm Magnum Break Action Rifle (Stambecco) Harvests",
+      "icon_url": "1/39_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7mm Magnum Break Action Rifle (Stambecco)",
+      "value": "weapon.BREAK_ACTION_RIFLE_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BREAK_ACTION_RIFLE_01_",
+      "type": "incremental",
+      "id": 62
+    },
+    {
+      "category": 1,
+      "group": 40,
+      "description": "%d 12 GA Pump Action Shotgun (Primal) harvests in the EHR.",
+      "title": "%d 12 GA Pump Action Shotgun (Primal) Harvests",
+      "icon_url": "1/40_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Pump Action Shotgun (Primal)",
+      "value": "weapon.PUMP_ACTION_SHOTGUN_03.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_PUMP_ACTION_SHOTGUN_03_",
+      "type": "incremental",
+      "id": 63
+    },
+    {
+      "category": 1,
+      "group": 41,
+      "description": "%d Compound Bow \"Snakebite\" (Winter Camo) harvests in the EHR.",
+      "title": "%d Compound Bow \"Snakebite\" (Winter Camo) Harvests",
+      "icon_url": "1/41_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Snakebite\" (Winter Camo)",
+      "value": "weapon.HUNTING_BOW_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_HUNTING_BOW_02_",
+      "type": "incremental",
+      "id": 64
+    },
+    {
+      "category": 1,
+      "group": 42,
+      "description": "%d 20 GA Semi-Automatic Shotgun (Carbon) harvests in the EHR.",
+      "title": "%d 20 GA Semi-Automatic Shotgun (Carbon) Harvests",
+      "icon_url": "1/42_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "20 GA Semi-Automatic Shotgun (Carbon)",
+      "value": "weapon.SEMI_AUTOMATIC_SHOTGUN_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SEMI_AUTOMATIC_SHOTGUN_02_",
+      "type": "incremental",
+      "id": 67
+    },
+    {
+      "category": 1,
+      "group": 43,
+      "description": "%d Recurve Bow (Carbon) harvests in the EHR.",
+      "title": "%d Recurve Bow (Carbon) Harvests",
+      "icon_url": "1/43_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Recurve Bow (Carbon)",
+      "value": "weapon.RECURVE_BOW_03.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_RECURVE_BOW_03_",
+      "type": "incremental",
+      "id": 68
+    },
+    {
+      "category": 1,
+      "group": 44,
+      "description": "%d .303 British Bolt Action Rifle (Classic) harvests in the EHR.",
+      "title": "%d .303 British Bolt Action Rifle (Classic) Harvests",
+      "icon_url": "1/44_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".303 British Bolt Action Rifle (Classic)",
+      "value": "weapon.BOLT_ACTION_RIFLE_303_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_303_01_",
+      "type": "incremental",
+      "id": 70
+    },
+    {
+      "category": 1,
+      "group": 45,
+      "description": "%d .22 \"Plinkington\" Semi-Automatic Rifle (Blue Marble) harvests in the EHR.",
+      "title": "%d .22 \"Plinkington\" Semi-Automatic Rifle (Blue Marble) Harvests",
+      "icon_url": "1/45_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".22 \"Plinkington\" Semi-Automatic Rifle (Blue Marble)",
+      "value": "weapon.RIFLE_SEMI_AUTO_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_RIFLE_SEMI_AUTO_01_",
+      "type": "incremental",
+      "id": 71
+    },
+    {
+      "category": 1,
+      "group": 46,
+      "description": "%d .270 Bolt Action Rifle (Composite) harvests in the EHR.",
+      "title": "%d .270 Bolt Action Rifle (Composite) Harvests",
+      "icon_url": "1/46_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".270 Bolt Action Rifle (Composite)",
+      "value": "weapon.WIN_BOLT_270_RIFLE_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_WIN_BOLT_270_RIFLE_02_",
+      "type": "incremental",
+      "id": 73
+    },
+    {
+      "category": 1,
+      "group": 47,
+      "description": "%d 7mm Magnum Break Action Rifle (Bouquetin) harvests in the EHR.",
+      "title": "%d 7mm Magnum Break Action Rifle (Bouquetin) Harvests",
+      "icon_url": "1/47_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7mm Magnum Break Action Rifle (Bouquetin)",
+      "value": "weapon.BREAK_ACTION_RIFLE_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BREAK_ACTION_RIFLE_02_",
+      "type": "incremental",
+      "id": 74
+    },
+    {
+      "category": 1,
+      "group": 48,
+      "description": "%d .45-70 Government Lever Action Rifle (Laminated Wood) harvests in the EHR.",
+      "title": "%d .45-70 Government Lever Action Rifle (Laminated Wood) Harvests",
+      "icon_url": "1/48_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".45-70 Government Lever Action Rifle (Laminated Wood)",
+      "value": "weapon.LEVER_ACTION_RIFLE_4570_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_RIFLE_4570_01_",
+      "type": "incremental",
+      "id": 79
+    },
+    {
+      "category": 1,
+      "group": 49,
+      "description": "%d .45-70 Government Lever Action Rifle (Engraved) harvests in the EHR.",
+      "title": "%d .45-70 Government Lever Action Rifle (Engraved) Harvests",
+      "icon_url": "1/49_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".45-70 Government Lever Action Rifle (Engraved)",
+      "value": "weapon.LEVER_ACTION_RIFLE_4570_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_RIFLE_4570_02_",
+      "type": "incremental",
+      "id": 80
+    },
+    {
+      "category": 1,
+      "group": 50,
+      "description": "%d .22 \"Plinkington\" Semi-Automatic Rifle (Winter Camo) harvests in the EHR.",
+      "title": "%d .22 \"Plinkington\" Semi-Automatic Rifle (Winter Camo) Harvests",
+      "icon_url": "1/50_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".22 \"Plinkington\" Semi-Automatic Rifle (Winter Camo)",
+      "value": "weapon.RIFLE_SEMI_AUTO_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_RIFLE_SEMI_AUTO_02_",
+      "type": "incremental",
+      "id": 84
+    },
+    {
+      "category": 1,
+      "group": 51,
+      "description": "%d .300 Bolt Action Rifle (Winter Camo) harvests in the EHR.",
+      "title": "%d .300 Bolt Action Rifle (Winter Camo) Harvests",
+      "icon_url": "1/51_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".300 Bolt Action Rifle (Winter Camo)",
+      "value": "weapon.BOLT_ACTION_RIFLE_WINTER_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_WINTER_01_",
+      "type": "incremental",
+      "id": 85
+    },
+    {
+      "category": 1,
+      "group": 52,
+      "description": "%d .454 Revolver (El Bisonte) harvests in the EHR.",
+      "title": "%d .454 Revolver (El Bisonte) Harvests",
+      "icon_url": "1/52_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".454 Revolver (El Bisonte)",
+      "value": "weapon.REVOLVER_454_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_REVOLVER_454_02_",
+      "type": "incremental",
+      "id": 86
+    },
+    {
+      "category": 1,
+      "group": 53,
+      "description": "%d .45 Long Colt Revolver (The Mule) harvests in the EHR.",
+      "title": "%d .45 Long Colt Revolver (The Mule) Harvests",
+      "icon_url": "1/54_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".45 Long Colt Revolver (The Mule)",
+      "value": "weapon.REVOLVER_454_03.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_REVOLVER_454_03_",
+      "type": "incremental",
+      "id": 87
+    },
+    {
+      "category": 1,
+      "group": 54,
+      "description": "%d .45 Long Colt Revolver (The Stallion) harvests in the EHR.",
+      "title": "%d .45 Long Colt Revolver (The Stallion) Harvests",
+      "icon_url": "1/53_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".45 Long Colt Revolver (The Stallion)",
+      "value": "weapon.REVOLVER_454_04.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_REVOLVER_454_04_",
+      "type": "incremental",
+      "id": 88
+    },
+    {
+      "category": 1,
+      "group": 55,
+      "description": "%d Reverse Draw Crossbow (Black) harvests in the EHR.",
+      "title": "%d Reverse Draw Crossbow (Black) Harvests",
+      "icon_url": "1/55_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Reverse Draw Crossbow (Black)",
+      "value": "weapon.CROSSBOW_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CROSSBOW_02_",
+      "type": "incremental",
+      "id": 89
+    },
+    {
+      "category": 1,
+      "group": 58,
+      "description": "%d 7.62x54R Bolt Action Rifle (Classic) harvests in the EHR.",
+      "title": "%d 7.62x54R Bolt Action Rifle (Classic) Harvests",
+      "icon_url": "1/58_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7.62x54R Bolt Action Rifle (Classic)",
+      "value": "weapon.MOSIN_NAGANT_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_MOSIN_NAGANT_01_",
+      "type": "incremental",
+      "id": 92
+    },
+    {
+      "category": 1,
+      "group": 59,
+      "description": "%d .45-70 Buffalo Rifle (Classic) harvests in the EHR.",
+      "title": "%d .45-70 Buffalo Rifle (Classic) Harvests",
+      "icon_url": "1/59_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".45-70 Buffalo Rifle (Classic)",
+      "value": "weapon.BUFFALO_RIFLE_4570_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BUFFALO_RIFLE_4570_01_",
+      "type": "incremental",
+      "id": 93
+    },
+    {
+      "category": 1,
+      "group": 60,
+      "description": "%d .30-06 Bolt Action Rifle (Classic) harvests in the EHR.",
+      "title": "%d .30-06 Bolt Action Rifle (Classic) Harvests",
+      "icon_url": "1/60_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-06 Bolt Action Rifle (Classic)",
+      "value": "weapon.BOLT_ACTION_RIFLE_3006_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_3006_01_",
+      "type": "incremental",
+      "id": 94
+    },
+    {
+      "category": 1,
+      "group": 61,
+      "description": "%d Compound Bow \"Pulsar\" (Black) harvests in the EHR.",
+      "title": "%d Compound Bow \"Pulsar\" (Black) Harvests",
+      "icon_url": "1/61_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Pulsar\" (Black)",
+      "value": "weapon.COMPOUND_BOW_03.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMPOUND_BOW_03_",
+      "type": "incremental",
+      "id": 95
+    },
+    {
+      "category": 1,
+      "group": 62,
+      "description": "%d .243 Bolt Action Rifle (Carbon) harvests in the EHR.",
+      "title": "%d .243 Bolt Action Rifle (Carbon) Harvests",
+      "icon_url": "1/62_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".243 Bolt Action Rifle (Carbon)",
+      "value": "weapon.BOLT_ACTION_RIFLE_243_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_243_01_",
+      "type": "incremental",
+      "id": 96
+    },
+    {
+      "category": 1,
+      "group": 63,
+      "description": "%d Cable-backed Bow (Traditional) harvests in the EHR.",
+      "title": "%d Cable-backed Bow (Traditional) Harvests",
+      "icon_url": "1/63_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Cable-backed Bow (Traditional)",
+      "value": "weapon.CABLE_BACKED_BOW_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CABLE_BACKED_BOW_01_",
+      "type": "incremental",
+      "id": 97
+    },
+    {
+      "category": 1,
+      "group": 64,
+      "description": "%d .340 Weatherby Magnum Bolt Action Rifle (Wood) harvests in the EHR.",
+      "title": "%d .340 Weatherby Magnum Bolt Action Rifle (Wood) Harvests",
+      "icon_url": "1/64_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".340 Weatherby Magnum Bolt Action Rifle (Wood)",
+      "value": "weapon.BOLT_ACTION_RIFLE_340_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_340_01_",
+      "type": "incremental",
+      "id": 98
+    },
+    {
+      "category": 1,
+      "group": 65,
+      "description": "%d .223 Semi-Automatic Rifle (Forest Camo) harvests in the EHR.",
+      "title": "%d .223 Semi-Automatic Rifle (Forest Camo) Harvests",
+      "icon_url": "1/65_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".223 Semi-Automatic Rifle (Forest Camo)",
+      "value": "weapon.SEMI_AUTO_RIFLE_223_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SEMI_AUTO_RIFLE_223_01_",
+      "type": "incremental",
+      "id": 99
+    },
+    {
+      "category": 1,
+      "group": 68,
+      "description": "%d Compound Bow \"Pulsar\" (Winter Camo) harvests in the EHR.",
+      "title": "%d Compound Bow \"Pulsar\" (Winter Camo) Harvests",
+      "icon_url": "1/68_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Pulsar\" (Winter Camo)",
+      "value": "weapon.COMPOUND_BOW_04.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMPOUND_BOW_04_",
+      "type": "incremental",
+      "id": 101
+    },
+    {
+      "category": 1,
+      "group": 69,
+      "description": "%d Compound Bow \"Pulsar\" (Forest Camo) harvests in the EHR.",
+      "title": "%d Compound Bow \"Pulsar\" (Forest Camo) Harvests",
+      "icon_url": "1/69_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Pulsar\" (Forest Camo)",
+      "value": "weapon.COMPOUND_BOW_05.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMPOUND_BOW_05_",
+      "type": "incremental",
+      "id": 102
+    },
+    {
+      "category": 1,
+      "group": 71,
+      "description": "%d Heavy Recurve Bow (InstinctiveArcher) harvests in the EHR.",
+      "title": "%d Heavy Recurve Bow (InstinctiveArcher) Harvests",
+      "icon_url": "1/71_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Heavy Recurve Bow (InstinctiveArcher)",
+      "value": "weapon.RECURVE_BOW_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_RECURVE_BOW_02_",
+      "type": "incremental",
+      "id": 100
+    },
+    {
+      "category": 1,
+      "group": 72,
+      "description": "%d .22 \"Plinkington\" Semi-Automatic Rifle (Wood) harvests in the EHR.",
+      "title": "%d .22 \"Plinkington\" Semi-Automatic Rifle (Wood) Harvests",
+      "icon_url": "1/72_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".22 \"Plinkington\" Semi-Automatic Rifle (Wood)",
+      "value": "weapon.RIFLE_SEMI_AUTO_03.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_RIFLE_SEMI_AUTO_03_",
+      "type": "incremental",
+      "id": 103
+    },
+    {
+      "category": 1,
+      "group": 73,
+      "description": "%d .270 Bolt Action Rifle (Grey Wolf) harvests in the EHR.",
+      "title": "%d .270 Bolt Action Rifle (Grey Wolf) Harvests",
+      "icon_url": "1/73_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".270 Bolt Action Rifle (Grey Wolf)",
+      "value": "weapon.WIN_BOLT_270_RIFLE_03.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_WIN_BOLT_270_RIFLE_03_",
+      "type": "incremental",
+      "id": 104
+    },
+    {
+      "category": 1,
+      "group": 75,
+      "description": "%d Reverse Draw Crossbow (Winter Camo) harvests in the EHR.",
+      "title": "%d Reverse Draw Crossbow (Winter Camo) Harvests",
+      "icon_url": "1/57_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Reverse Draw Crossbow (Winter Camo)",
+      "value": "weapon.CROSSBOW_04.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CROSSBOW_04_",
+      "type": "incremental",
+      "id": 116
+    },
+    {
+      "category": 1,
+      "group": 76,
+      "description": "%d .308 Bolt Action Rifle (Carbon) harvests in the EHR.",
+      "title": "%d .308 Bolt Action Rifle (Carbon) Harvests",
+      "icon_url": "1/74_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".308 Bolt Action Rifle (Carbon)",
+      "value": "weapon.BOLT_ACTION_RIFLE_308_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_308_02_",
+      "type": "incremental",
+      "id": 117
+    },
+    {
+      "category": 1,
+      "group": 79,
+      "description": "%d 16 GA Side-by-Side Shotgun (Standard) harvests in the EHR.",
+      "title": "%d 16 GA Side-by-Side Shotgun (Standard) Harvests",
+      "icon_url": "1/75_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "16 GA Side By Side Shotgun (Standard)",
+      "value": "weapon.16GA_SIDE_BY_SIDE_SHOTGUN.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_16GA_SIDE_BY_SIDE_SHOTGUN_",
+      "type": "incremental",
+      "id": 121
+    },
+    {
+      "category": 1,
+      "group": 82,
+      "description": "%d 10mm Semi-Automatic Pistol (Black) harvests in the EHR.",
+      "title": "%d 10mm Semi-Automatic Pistol (Black) Harvests",
+      "icon_url": "1/76_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "10mm Semi-Automatic Pistol (Black)",
+      "value": "weapon.PISTOL_10MM.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_PISTOL_10MM_",
+      "type": "incremental",
+      "id": 123
+    },
+    {
+      "category": 1,
+      "group": 84,
+      "description": "%d .17 HMR Lever Action Rifle (Standard) harvests in the EHR.",
+      "title": "%d .17 HMR Lever Action Rifle (Standard) Harvests",
+      "icon_url": "1/77_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".17 HMR Lever Action Rifle (Standard)",
+      "value": "weapon.RIFLE_17HMR.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_RIFLE_17HMR_",
+      "type": "incremental",
+      "id": 126
+    },
+    {
+      "category": 1,
+      "group": 85,
+      "description": "%d 10 GA Lever Action Shotgun (Standard) harvests in the EHR.",
+      "title": "%d 10 GA Lever Action Shotgun (Standard) Harvests",
+      "icon_url": "1/78_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "10 GA Lever Action Shotgun (Standard)",
+      "value": "weapon.LEVER_ACTION_SHOTGUN.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_SHOTGUN_",
+      "type": "incremental",
+      "id": 128
+    },
+    {
+      "category": 1,
+      "group": 86,
+      "description": "%d .30-06 Stutzen Bolt Action Rifle (Classic) harvests in the EHR.",
+      "title": "%d .30-06 Stutzen Bolt Action Rifle (Classic) Harvests",
+      "icon_url": "1/79_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-06 Stutzen Bolt Action Rifle (Classic)",
+      "value": "weapon.STUTZEN_MANLY_LUXURY.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_STUTZEN_MANLY_LUXURY_",
+      "type": "incremental",
+      "id": 129
+    },
+    {
+      "category": 1,
+      "group": 88,
+      "description": "%d .30 R O/U Break Action Rifle (Wood) harvests in the EHR.",
+      "title": "%d .30 R O/U Break Action Rifle (Wood) Harvests",
+      "icon_url": "1/80_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30 R O/U Break Action Rifle (Wood)",
+      "value": "weapon.OVER_AND_UNDER_30R_RIFLE.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_30R_RIFLE_",
+      "type": "incremental",
+      "id": 131
+    },
+    {
+      "category": 1,
+      "group": 89,
+      "description": "%d 6.5x55 Bolt Action Rifle (Panther) harvests in the EHR.",
+      "title": "%d 6.5x55 Bolt Action Rifle (Panther) Harvests",
+      "icon_url": "1/82_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "6.5x55 Bolt Action Rifle (Panther)",
+      "value": "weapon.BOLT_ACTION_RIFLE_PANTHER.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_PANTHER_",
+      "type": "incremental",
+      "id": 132
+    },
+    {
+      "category": 1,
+      "group": 96,
+      "description": "%d 9.3x74R O/U Break Action Rifle (Standard) harvests in the EHR.",
+      "title": "%d 9.3x74R O/U Break Action Rifle (Standard)",
+      "icon_url": "1/83_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "9.3x74R O/U Break Action Rifle (Standard)",
+      "value": "weapon.OVER_AND_UNDER_93X74R.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_93X74R_",
+      "type": "incremental",
+      "id": 138
+    },
+    {
+      "category": 1,
+      "group": 97,
+      "description": "%d .405 Lever Action Rifle (Standard) harvests in the EHR.",
+      "title": "%d .405 Lever Action Rifle (Standard)",
+      "icon_url": "1/81_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".405 Lever Action Rifle (Standard)",
+      "value": "weapon.LEVER_ACTION_405.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_405_",
+      "type": "incremental",
+      "id": 139
+    },
+    {
+      "category": 1,
+      "group": 98,
+      "description": "%d .50 Inline Muzzleloading Pistol (Silver) harvests in the EHR.",
+      "title": "%d .50 Inline Muzzleloading Pistol (Silver)",
+      "icon_url": "1/84_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".50 Inline Muzzleloading Pistol (Silver)",
+      "value": "weapon.MUZZLE_PISTOL.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_MUZZLE_PISTOL_",
+      "type": "incremental",
+      "id": 140
+    },
+    {
+      "category": 1,
+      "group": 99,
+      "description": "%d 7x64mm Bolt Action Rifle (Wood) harvests in the EHR.",
+      "title": "%d 7x64mm Bolt Action Rifle (Wood)",
+      "icon_url": "1/85_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7x64mm Bolt Action Rifle (Wood)",
+      "value": "weapon.BOLT_ACTION_7X64.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_7X64_",
+      "type": "incremental",
+      "id": 141
+    },
+    {
+      "category": 1,
+      "group": 101,
+      "description": "%d Reverse Draw Crossbow (Forest Camo) harvests in the EHR.",
+      "title": "%d Reverse Draw Crossbow (Forest Camo) Harvests",
+      "icon_url": "1/56_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Reverse Draw Crossbow (Forest Camo)",
+      "value": "weapon.CROSSBOW_03.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CROSSBOW_03_",
+      "type": "incremental",
+      "id": 143
+    },
+    {
+      "category": 1,
+      "group": 102,
+      "description": "%d .30-06 Lever Action Rifle (Forest Camo) harvests in the EHR.",
+      "title": "%d .30-06 Lever Action Rifle (Forest Camo) Harvests",
+      "icon_url": "1/premium_1_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-06 Lever Action Rifle (Forest Camo)",
+      "value": "weapon.LEVER_ACTION_RIFLE_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_RIFLE_02_",
+      "type": "incremental",
+      "id": 144
+    },
+    {
+      "category": 1,
+      "group": 103,
+      "description": "%d 16GA/9.3x74R Drilling Combination Gun (Elegant Wood) harvests in the EHR.",
+      "title": "%d 16GA/9.3x74R Drilling Combination Gun (Elegant Wood) Harvests",
+      "icon_url": "1/86_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "16GA / 9.3x74R Drilling Combination Gun (Elegant Wood)",
+      "value": "weapon.COMBINATION_GUN_93X74R_16GA.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMBINATION_GUN_93X74R_16GA_",
+      "type": "incremental",
+      "id": 145
+    },
+    {
+      "category": 1,
+      "group": 104,
+      "description": "%d .30 R O/U Break Action Rifle (Engraved) harvests in the EHR.",
+      "title": "%d .30 R O/U Break Action Rifle (Engraved) Harvests",
+      "icon_url": "1/87_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30 R O/U Break Action Rifle (Engraved)",
+      "value": "weapon.OVER_AND_UNDER_30R_RIFLE_PREMIUM.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_30R_RIFLE_PREMIUM_",
+      "type": "incremental",
+      "id": 146
+    },
+    {
+      "category": 1,
+      "group": 106,
+      "description": "%d .308 \"Wolfsbane\" Handgun (Wolfsbane) harvests in the EHR.",
+      "title": "%d .308 \"Wolfsbane\" Handgun (Wolfsbane) Harvests",
+      "icon_url": "1/90_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".308 \"Wolfsbane\" Handgun (Wolfsbane)",
+      "value": "weapon.SINGLE_SHOT_HANDGUN_308_HALLOWEEN.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SINGLE_SHOT_HANDGUN_308_HALLOWEEN_",
+      "type": "incremental",
+      "id": 148
+    },
+    {
+      "category": 1,
+      "group": 107,
+      "description": "%d Crossbow Pistol (Standard) harvests in the EHR.",
+      "title": "%d Crossbow Pistol (Standard) Harvests",
+      "icon_url": "1/89_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Crossbow Pistol (Standard)",
+      "value": "weapon.CROSSBOW_PISTOL_01.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CROSSBOW_PISTOL_01_",
+      "type": "incremental",
+      "id": 149
+    },
+    {
+      "category": 1,
+      "group": 108,
+      "description": "%d Crossbow Pistol (Wolfsbane) harvests in the EHR.",
+      "title": "%d Crossbow Pistol (Wolfsbane) Harvests",
+      "icon_url": "1/91_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Crossbow Pistol (Wolfsbane)",
+      "value": "weapon.CROSSBOW_PISTOL_HALLOWEEN.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_CROSSBOW_PISTOL_HALLOWEEN_",
+      "type": "incremental",
+      "id": 150
+    },
+    {
+      "category": 1,
+      "group": 109,
+      "description": "%d 8x57 IS Anschütz 1780 D FL Bolt Action Rifle (Holidays 2018 Edition) harvests in the EHR.",
+      "title": "%d 8x57 IS Anschütz 1780 D FL Bolt Action Rifle (Holidays 2018 Edition) Harvests",
+      "icon_url": "1/92_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "8x57 IS Anschütz 1780 D FL Bolt Action Rifle (Holidays 2018 Edition)",
+      "value": "weapon.BOLT_ACTION_RIFLE_ANSCHUTZ_8X57_HOLIDAYS.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_ANSCHUTZ_8X57_HOLIDAYS_",
+      "type": "incremental",
+      "id": 151
+    },
+    {
+      "category": 1,
+      "group": 110,
+      "description": "%d 7mm-08 Scout Bolt Action Rifle (Standard) harvests in the EHR.",
+      "title": "%d 7mm-08 Scout Bolt Action Rifle (Standard) Harvests",
+      "icon_url": "1/93_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7mm-08 Scout Bolt Action Rifle (Standard)",
+      "value": "weapon.SCOUT_RIFLE_243.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SCOUT_RIFLE_243_",
+      "type": "incremental",
+      "id": 152
+    },
+    {
+      "category": 1,
+      "group": 111,
+      "description": "%d 7mm-08 Scout Bolt Action Rifle (Elite) harvests in the EHR.",
+      "title": "%d 7mm-08 Scout Bolt Action Rifle (Elite) Harvests",
+      "icon_url": "1/94_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7mm-08 Scout Bolt Action Rifle (Elite)",
+      "value": "weapon.SCOUT_RIFLE_ELITE_243.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SCOUT_RIFLE_ELITE_243_",
+      "type": "incremental",
+      "id": 153
+    },
+    {
+      "category": 1,
+      "group": 112,
+      "description": "%d 9.3x74R O/U Break Action Rifle (Engraved) harvests in the EHR.",
+      "title": "%d 9.3x74R O/U Break Action Rifle (Engraved)",
+      "icon_url": "1/95_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "9.3x74R O/U Break Action Rifle (Engraved)",
+      "value": "weapon.OVER_AND_UNDER_93X74R_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_93X74R_02_",
+      "type": "incremental",
+      "id": 154
+    },
+    {
+      "category": 1,
+      "group": 113,
+      "description": "%d 16GA/9.3x74R Drilling Combination Gun (Engraved) harvests in the EHR.",
+      "title": "%d 16GA/9.3x74R Drilling Combination Gun (Engraved)",
+      "icon_url": "1/100_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "16GA / 9.3x74R Drilling Combination Gun (Engraved)",
+      "value": "weapon.COMBINATION_GUN_93X74R_16GA_ENGRAVED.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMBINATION_GUN_93X74R_16GA_ENGRAVED_",
+      "type": "incremental",
+      "id": 155
+    },
+    {
+      "category": 1,
+      "group": 114,
+      "description": "%d Compound Bow \"Red Dragon\" (Oriental) harvests in the EHR.",
+      "title": "%d Compound Bow \"Red Dragon\" (Oriental)",
+      "icon_url": "1/101_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Red Dragon\" (Oriental)",
+      "value": "weapon.PARKER_PYTHON_ENGRAVED.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_PARKER_PYTHON_ENGRAVED_",
+      "type": "incremental",
+      "id": 156
+    },
+    {
+      "category": 1,
+      "group": 115,
+      "description": "%d 7x64mm Bolt Action Rifle (Engraved) harvests in the EHR.",
+      "title": "%d 7x64mm Bolt Action Rifle (Engraved)",
+      "icon_url": "1/99_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7x64mm Bolt Action Rifle (Engraved)",
+      "value": "weapon.BOLT_ACTION_7X64_ENGRAVED.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_7X64_ENGRAVED_",
+      "type": "incremental",
+      "id": 157
+    },
+    {
+      "category": 1,
+      "group": 116,
+      "description": "%d .30 R O/U Break Action Rifle (Engraved II) harvests in the EHR.",
+      "title": "%d .30 R O/U Break Action Rifle (Engraved II)",
+      "icon_url": "1/96_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30 R O/U Break Action Rifle (Engraved II)",
+      "value": "weapon.OVER_AND_UNDER_30R_RIFLE_PREMIUM_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_30R_RIFLE_PREMIUM_02_",
+      "type": "incremental",
+      "id": 158
+    },
+    {
+      "category": 1,
+      "group": 117,
+      "description": "%d .223 Semi-Automatic Rifle (Black) harvests in the EHR.",
+      "title": "%d .223 Semi-Automatic Rifle (Black)",
+      "icon_url": "1/97_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".223 Semi-Automatic Rifle (Black)",
+      "value": "weapon.SEMI_AUTO_RIFLE_223_02.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SEMI_AUTO_RIFLE_223_02_",
+      "type": "incremental",
+      "id": 159
+    },
+    {
+      "category": 1,
+      "group": 118,
+      "description": "%d Compound Bow \"Pulsar\" (Blazing Orange) harvests in the EHR.",
+      "title": "%d Compound Bow \"Pulsar\" (Blazing Orange)",
+      "icon_url": "1/102_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Pulsar\" (Blazing Orange)",
+      "value": "weapon.COMPOUND_BOW_06.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMPOUND_BOW_06_",
+      "type": "incremental",
+      "id": 160
+    },
+    {
+      "category": 1,
+      "group": 119,
+      "description": "%d .405 Lever Action Rifle (Engraved) harvests in the EHR.",
+      "title": "%d .405 Lever Action Rifle (Engraved)",
+      "icon_url": "1/98_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".405 Lever Action Rifle (Engraved)",
+      "value": "weapon.LEVER_ACTION_405_ENGRAVED.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_405_ENGRAVED_",
+      "type": "incremental",
+      "id": 161
+    },
+    {
+      "category": 1,
+      "group": 120,
+      "description": "%d 12 GA Blaser F3 Game O/U Shotgun (Forest Camo) harvests in the EHR.",
+      "title": "%d 12 GA Blaser F3 Game O/U Shotgun (Forest Camo)",
+      "icon_url": "1/103_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Blaser F3 Game O/U Shotgun (Forest Camo)",
+      "value": "weapon.OVER_AND_UNDER_SHOTGUN_BLASER_FC.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_OVER_AND_UNDER_SHOTGUN_BLASER_FC_",
+      "type": "incremental",
+      "id": 162
+    },
+    {
+      "category": 1,
+      "group": 121,
+      "description": "%d 20 GA Semi-Automatic Shotgun (Winter Camo) harvests in the EHR.",
+      "title": "%d 20 GA Semi-Automatic Shotgun (Winter Camo) Harvests",
+      "icon_url": "1/104_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "20 GA Semi-Automatic Shotgun (Winter Camo)",
+      "value": "weapon.SEMI_AUTOMATIC_SHOTGUN_WC.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SEMI_AUTOMATIC_SHOTGUN_WC_",
+      "type": "incremental",
+      "id": 163
+    },
+    {
+      "category": 1,
+      "group": 123,
+      "description": "%d 12 GA Semi-Automatic Maisto Shotgun (Wood) harvests in the EHR.",
+      "title": "%d 12 GA Semi-Automatic Maisto Shotgun (Wood) Harvests",
+      "icon_url": "1/105_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Semi Automatic Maisto Shotgun (Wood)",
+      "value": "weapon.SHOTGUN_12GA_SA_WOOD.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SHOTGUN_12GA_SA_WOOD_",
+      "type": "incremental",
+      "id": 165
+    },
+    {
+      "category": 1,
+      "group": 124,
+      "description": "%d 12 GA Semi-Automatic Maisto Shotgun (Synthetic) harvests in the EHR.",
+      "title": "%d 12 GA Semi-Automatic Maisto Shotgun (Synthetic) Harvests",
+      "icon_url": "1/106_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Semi Automatic Maisto Shotgun (Synthetic)",
+      "value": "weapon.SHOTGUN_12GA_SA_SYNTHETIC.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SHOTGUN_12GA_SA_SYNTHETIC_",
+      "type": "incremental",
+      "id": 166
+    },
+    {
+      "category": 1,
+      "group": 125,
+      "description": "%d 12 GA Semi-Automatic Maisto Shotgun (Engraved) harvests in the EHR.",
+      "title": "%d 12 GA Semi-Automatic Maisto Shotgun (Engraved) Harvests",
+      "icon_url": "1/107_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "12 GA Semi Automatic Maisto Shotgun (Engraved)",
+      "value": "weapon.SHOTGUN_12GA_SA_ENGRAVED.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SHOTGUN_12GA_SA_ENGRAVED_",
+      "type": "incremental",
+      "id": 167
+    },
+    {
+      "category": 1,
+      "group": 134,
+      "description": "%d 12 GA Semi-Automatic Maisto Sawed-Off Shotgun (Wolfsbane) harvests in the EHR.",
+      "title": "%d 12 GA Semi-Automatic Maisto Sawed-Off Shotgun (Wolfsbane) Harvests",
+      "icon_url": "1/110_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Maisto 12 GA Sawed-Off Shotgun (Wolfsbane)",
+      "value": "weapon.SHOTGUN_12GA_SA_WOLFSBANE.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SHOTGUN_12GA_SA_WOLFSBANE_",
+      "type": "incremental",
+      "id": 177
+    },
+    {
+      "category": 1,
+      "group": 136,
+      "description": "%d Compound Bow \"Parker Python\" (BinkieTheHunter) harvests in the EHR.",
+      "title": "%d Parker Python (BinkieTheHunter) Harvests",
+      "icon_url": "1/111_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Parker Python\" (BinkieTheHunter)",
+      "value": "weapon.PARKER_PYTHON_BINKIETHEHUNTER.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-179-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_PARKER_PYTHON_BINKIETHEHUNTER_",
+      "type": "incremental",
+      "id": 179
+    },
+    {
+      "category": 1,
+      "group": 137,
+      "description": "%d Compound Bow \"Parker Python\" (Flinter) harvests in the EHR.",
+      "title": "%d Parker Python (Flinter) Harvests",
+      "icon_url": "1/112_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Parker Python\" (Flinter)",
+      "value": "weapon.PARKER_PYTHON_FLINTER.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-180-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_PARKER_PYTHON_FLINTER_",
+      "type": "incremental",
+      "id": 180
+    },
+    {
+      "category": 1,
+      "group": 138,
+      "description": "%d .30-06 Stutzen Bolt Action Rifle (JaxyBeard) harvests in the EHR.",
+      "title": "%d .30-06 Stutzen Bolt Action Rifle (JaxyBeard) Harvests",
+      "icon_url": "1/114_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-06 Stutzen Bolt Action Rifle (JaxyBeard)",
+      "value": "weapon.BOLT_ACTION_RIFLE_3006_JAXYBEARD.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-181-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_3006_JAXYBEARD_",
+      "type": "incremental",
+      "id": 181
+    },
+    {
+      "category": 1,
+      "group": 139,
+      "description": "%d Compound Bow \"Parker Python\" (KillClynton) harvests in the EHR.",
+      "title": "%d Parker Python (KillClynton) Harvests",
+      "icon_url": "1/113_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Parker Python\" (KillClynton)",
+      "value": "weapon.PARKER_PYTHON_KILLCLYNTON.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-182-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_PARKER_PYTHON_KILLCLYNTON_",
+      "type": "incremental",
+      "id": 182
+    },
+    {
+      "category": 1,
+      "group": 140,
+      "description": "%d 7mm-08 Scout Bolt Action Rifle (Kinsko) harvests in the EHR.",
+      "title": "%d 7mm-08 Scout Bolt Action Rifle (Kinsko) Harvests",
+      "icon_url": "1/120_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "7mm-08 Scout Bolt Action Rifle (Kinsko)",
+      "value": "weapon.SCOUT_RIFLE_ELITE_243_KINSKO.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-183-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SCOUT_RIFLE_ELITE_243_KINSKO_",
+      "type": "incremental",
+      "id": 183
+    },
+    {
+      "category": 1,
+      "group": 141,
+      "description": "%d .30-06 Stutzen Bolt Action Rifle (Mel) harvests in the EHR.",
+      "title": "%d .30-06 Stutzen Bolt Action Rifle (Mel) Harvests",
+      "icon_url": "1/115_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".30-06 Stutzen Bolt Action Rifle (Mel)",
+      "value": "weapon.STUTZEN_MANLY_LUXURY_MEL.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-184-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_STUTZEN_MANLY_LUXURY_MEL_",
+      "type": "incremental",
+      "id": 184
+    },
+    {
+      "category": 1,
+      "group": 142,
+      "description": "%d Compound Bow \"Pulsar\" (NockedUp) harvests in the EHR.",
+      "title": "%d Pulsar (NockedUp) Harvests",
+      "icon_url": "1/121_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "Compound Bow \"Pulsar\" (NockedUp)",
+      "value": "weapon.COMPOUND_BOW_07_NOCKEDUP.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-185-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_COMPOUND_BOW_07_NOCKEDUP_",
+      "type": "incremental",
+      "id": 185
+    },
+    {
+      "category": 1,
+      "group": 143,
+      "description": "%d .223 Semi-Automatic Rifle (Pro XCK) harvests in the EHR.",
+      "title": "%d .223 Semi-Automatic Rifle (Pro XCK) Harvests",
+      "icon_url": "1/116_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".223 Semi-Automatic Rifle (Pro XCK)",
+      "value": "weapon.SEMI_AUTO_RIFLE_223_PROXCK.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-186-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SEMI_AUTO_RIFLE_223_PROXCK_",
+      "type": "incremental",
+      "id": 186
+    },
+    {
+      "category": 1,
+      "group": 144,
+      "description": "%d .223 Semi-Automatic Rifle (ronMctube) harvests in the EHR.",
+      "title": "%d .223 Semi-Automatic Rifle (ronMctube) Harvests",
+      "icon_url": "1/117_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".223 Semi-Automatic Rifle (ronMctube)",
+      "value": "weapon.SEMI_AUTO_RIFLE_223_RONMCTUBE.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-187-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_SEMI_AUTO_RIFLE_223_RONMCTUBE_",
+      "type": "incremental",
+      "id": 187
+    },
+    {
+      "category": 1,
+      "group": 145,
+      "description": "%d 6.5x55 Bolt Action Rifle (Scarecrow) harvests in the EHR.",
+      "title": "%d 6.5x55 Bolt Action Rifle (Scarecrow) Harvests",
+      "icon_url": "1/119_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": "6.5x55 Bolt Action Rifle (Scarecrow)",
+      "value": "weapon.BOLT_ACTION_RIFLE_SCARECROW.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-188-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_BOLT_ACTION_RIFLE_SCARECROW_",
+      "type": "incremental",
+      "id": 188
+    },
+    {
+      "category": 1,
+      "group": 146,
+      "description": "%d .405 Lever Action Rifle (TreeKiwi) harvests in the EHR.",
+      "title": "%d .405 Lever Action Rifle (TreeKiwi) Harvests",
+      "icon_url": "1/118_90.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "group_title": ".405 Lever Action Rifle (TreeKiwi)",
+      "value": "weapon.LEVER_ACTION_405_TREEKIWI.*.ethical_kills",
+      "category_title": "Weapons",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-189-title-0"
+      ],
+      "steam_triggers": [
+        250
+      ],
+      "hidden": null,
+      "steam_prefix": "WEAPON_LEVER_ACTION_405_TREEKIWI_",
+      "type": "incremental",
+      "id": 189
+    },
+    {
+      "category": 2,
+      "group": 0,
+      "description": "%d km traveled.",
+      "title": "%d Traveled",
+      "icon_url": "2/0_90.png",
+      "triggers": [
+        10,
+        42,
+        233,
+        522,
+        1185,
+        1987,
+        5851,
+        40076
+      ],
+      "group_title": "Distance",
+      "value": "distance",
+      "category_title": "Exploration",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-25-title-0",
+        "achievement-25-title-1",
+        "achievement-25-title-2",
+        "achievement-25-title-3",
+        "achievement-25-title-4",
+        "achievement-25-title-5",
+        "achievement-25-title-6",
+        "achievement-25-title-7"
+      ],
+      "steam_triggers": [
+        1987
+      ],
+      "hidden": null,
+      "steam_prefix": "TRAVEL_",
+      "type": "incremental",
+      "id": 25
+    },
+    {
+      "category": 2,
+      "group": 1,
+      "description": "%d total hours spent hunting.",
+      "title": "%d hours",
+      "icon_url": "2/1_90.png",
+      "triggers": [
+        1,
+        24,
+        48,
+        72,
+        168,
+        336,
+        720,
+        8760
+      ],
+      "group_title": "Duration",
+      "value": "duration",
+      "category_title": "Exploration",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [
+        "achievement-26-title-0",
+        "achievement-26-title-1",
+        "achievement-26-title-2",
+        "achievement-26-title-3",
+        "achievement-26-title-4",
+        "achievement-26-title-5",
+        "achievement-26-title-6",
+        "achievement-26-title-7"
+      ],
+      "steam_triggers": [
+        1,
+        24,
+        48,
+        72,
+        168,
+        336,
+        720,
+        8760
+      ],
+      "hidden": null,
+      "steam_prefix": "PLAYED_",
+      "type": "incremental",
+      "id": 26
+    },
+    {
+      "category": 4,
+      "group": 127,
+      "description": "%d of Easy Daily Missions completed",
+      "title": "%d Easy Missions",
+      "icon_url": "3/easy_150.png",
+      "triggers": [
+        1,
+        25,
+        50,
+        100,
+        250
+      ],
+      "group_title": "Easy missions",
+      "value": "daily_missions.EASY.days",
+      "category_title": "Daily Missions",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [],
+      "hidden": null,
+      "steam_prefix": "DAILY_MISSIONS_EASY_DAYS",
+      "type": "incremental",
+      "id": 169
+    },
+    {
+      "category": 4,
+      "group": 128,
+      "description": "%d of Medium Daily Missions completed",
+      "title": "%d Medium Missions",
+      "icon_url": "3/medium_150.png",
+      "triggers": [
+        1,
+        10,
+        25,
+        50,
+        100
+      ],
+      "group_title": "Medium missions",
+      "value": "daily_missions.MEDIUM.days",
+      "category_title": "Daily Missions",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [],
+      "hidden": null,
+      "steam_prefix": "DAILY_MISSIONS_MEDIUM_DAYS",
+      "type": "incremental",
+      "id": 170
+    },
+    {
+      "category": 4,
+      "group": 129,
+      "description": "%d of Hard Daily Missions completed",
+      "title": "%d Hard Missions",
+      "icon_url": "3/hard_150.png",
+      "triggers": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "group_title": "Hard missions",
+      "value": "daily_missions.HARD.days",
+      "category_title": "Daily Missions",
+      "conditions": null,
+      "difficulty": null,
+      "titles": [],
+      "steam_triggers": [],
+      "hidden": null,
+      "steam_prefix": "DAILY_MISSIONS_HARD_DAYS",
+      "type": "incremental",
+      "id": 171
+    }
+  ]
+}

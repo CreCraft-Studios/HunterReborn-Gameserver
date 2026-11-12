@@ -1,0 +1,31 @@
+﻿//from client
+
+1 - projectile hit info on the animal
+2 - state of the animal
+3 - harvest animal
+4 - request to upload photo taken. Either trophy shot or game captured screenshot when you fired
+(photo type
+2 - trophy shot
+14 - when fired weapon
+)
+6 - consume item
+7 - info about the animal (this is a guess based on data sent with this event id)
+11 - spotting an animal
+12 - location of player to animal as well as the animals track.
+(track types:
+	0 - blood track
+	9 - audio clue
+	10 - poo
+	28 - footprint
+)
+13 - might be about time for animal to bleed to death???
+22 - score details about the animal
+23 - treestand data when placed
+25 - place object such as treestand, tent, blind, etc.
+
+
+
+//from server (a.k.a updates)
+3 - message popup
+6 - score of the animal
+11 - response to trophy photo shot

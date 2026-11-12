@@ -1,0 +1,277 @@
+{
+  "default_inventory_capacity": 10000,
+  "boost": [
+    {
+      "item": {
+        "extra": {},
+        "saletype": null,
+        "image": "upgrade_capacity",
+        "notbuyable": 0,
+        "hunterscoreGiveLevel": null,
+        "id": 92,
+        "group": 15,
+        "ownMultiple": false,
+        "inventory": {
+          "inbackpack": true,
+          "slots": [
+            0
+          ],
+          "capacity": 10000,
+          "slotUnlock": null,
+          "weight": 0
+        },
+        "units": null,
+        "hidden": 0,
+        "type": 15,
+        "silver_price": 5000,
+        "subcat": {
+          "id": 27,
+          "name": "Inventory",
+          "define": "BOOST_CAPACITY"
+        },
+        "price": 500,
+        "ownLimit": null,
+        "shortname": null,
+        "name": "Increased Capacity",
+        "cat": 9,
+        "client_type": 15,
+        "define": "BACKPACK",
+        "variationname": null
+      },
+      "own": true
+    },
+    {
+      "item": {
+        "extra": {},
+        "saletype": null,
+        "image": "equipment_pouch",
+        "notbuyable": 0,
+        "hunterscoreGiveLevel": 300,
+        "id": 178,
+        "group": 15,
+        "ownMultiple": false,
+        "inventory": {
+          "inbackpack": true,
+          "slots": [
+            0
+          ],
+          "capacity": 0,
+          "slotUnlock": "SMALL_ITEM_SLOT_04",
+          "weight": 0
+        },
+        "units": null,
+        "hidden": 0,
+        "type": 21,
+        "silver_price": 3500,
+        "subcat": {
+          "id": 27,
+          "name": "Inventory",
+          "define": "BOOST_CAPACITY"
+        },
+        "price": 350,
+        "ownLimit": null,
+        "shortname": null,
+        "name": "Small Equipment Pouch 4",
+        "cat": 9,
+        "client_type": 21,
+        "define": "SMALL_ITEM_POUCH_01",
+        "variationname": null
+      },
+      "own": true
+    },
+    {
+      "item": {
+        "extra": {},
+        "saletype": null,
+        "image": "equipment_pouch",
+        "notbuyable": 0,
+        "hunterscoreGiveLevel": 900,
+        "id": 179,
+        "group": 15,
+        "ownMultiple": false,
+        "inventory": {
+          "inbackpack": true,
+          "slots": [
+            0
+          ],
+          "capacity": 0,
+          "slotUnlock": "SMALL_ITEM_SLOT_05",
+          "weight": 0
+        },
+        "units": null,
+        "hidden": 0,
+        "type": 21,
+        "silver_price": 4500,
+        "subcat": {
+          "id": 27,
+          "name": "Inventory",
+          "define": "BOOST_CAPACITY"
+        },
+        "price": 450,
+        "ownLimit": null,
+        "shortname": null,
+        "name": "Small Equipment Pouch 5",
+        "cat": 9,
+        "client_type": 21,
+        "define": "SMALL_ITEM_POUCH_02",
+        "variationname": null
+      },
+      "own": true
+    },
+    {
+      "item": {
+        "extra": {},
+        "saletype": null,
+        "image": "equipment_pouch",
+        "notbuyable": 0,
+        "hunterscoreGiveLevel": 1800,
+        "id": 180,
+        "group": 15,
+        "ownMultiple": false,
+        "inventory": {
+          "inbackpack": true,
+          "slots": [
+            0
+          ],
+          "capacity": 0,
+          "slotUnlock": "SMALL_ITEM_SLOT_06",
+          "weight": 0
+        },
+        "units": null,
+        "hidden": 0,
+        "type": 21,
+        "silver_price": 5500,
+        "subcat": {
+          "id": 27,
+          "name": "Inventory",
+          "define": "BOOST_CAPACITY"
+        },
+        "price": 550,
+        "ownLimit": null,
+        "shortname": null,
+        "name": "Small Equipment Pouch 6",
+        "cat": 9,
+        "client_type": 21,
+        "define": "SMALL_ITEM_POUCH_03",
+        "variationname": null
+      },
+      "own": false
+    },
+    {
+      "item": {
+        "extra": {},
+        "saletype": null,
+        "image": "equipment_handgun_holster",
+        "notbuyable": 0,
+        "hunterscoreGiveLevel": 3000,
+        "id": 181,
+        "group": 15,
+        "ownMultiple": false,
+        "inventory": {
+          "inbackpack": true,
+          "slots": [
+            0
+          ],
+          "capacity": 0,
+          "slotUnlock": "SMALL_WEAPON_SLOT_01",
+          "weight": 0
+        },
+        "units": null,
+        "hidden": 0,
+        "type": 21,
+        "silver_price": 6500,
+        "subcat": {
+          "id": 27,
+          "name": "Inventory",
+          "define": "BOOST_CAPACITY"
+        },
+        "price": 650,
+        "ownLimit": null,
+        "shortname": null,
+        "name": "Small Weapon Holster",
+        "cat": 9,
+        "client_type": 21,
+        "define": "SMALL_WEAPON_HOLSTER_01",
+        "variationname": null
+      },
+      "own": false
+    },
+    {
+      "item": {
+        "extra": {},
+        "saletype": null,
+        "image": "caller_lanyard",
+        "notbuyable": 0,
+        "hunterscoreGiveLevel": null,
+        "id": 782,
+        "group": 15,
+        "ownMultiple": false,
+        "inventory": {
+          "inbackpack": true,
+          "slots": [],
+          "capacity": 0,
+          "slotUnlock": null,
+          "weight": 0
+        },
+        "units": null,
+        "hidden": 0,
+        "type": 39,
+        "silver_price": 4500,
+        "subcat": {
+          "id": 27,
+          "name": "Inventory",
+          "define": "BOOST_CAPACITY"
+        },
+        "price": 450,
+        "ownLimit": null,
+        "shortname": null,
+        "name": "Duck Caller Lanyard",
+        "cat": 9,
+        "client_type": 39,
+        "define": "WATERFOWL_CALLER_NECKLACE",
+        "variationname": null
+      },
+      "own": false
+    },
+    {
+      "item": {
+        "extra": {},
+        "saletype": null,
+        "image": "dog_gps_01",
+        "notbuyable": 0,
+        "hunterscoreGiveLevel": null,
+        "id": 674,
+        "group": 18,
+        "ownMultiple": false,
+        "inventory": {
+          "inbackpack": true,
+          "slots": [
+            0,
+            30
+          ],
+          "capacity": 0,
+          "slotUnlock": null,
+          "weight": 0
+        },
+        "units": null,
+        "hidden": 0,
+        "type": 26,
+        "silver_price": 3490,
+        "subcat": {
+          "id": 60,
+          "name": "Dog Equipment",
+          "define": "DOG_EQUIPMENT"
+        },
+        "price": 349,
+        "ownLimit": null,
+        "shortname": null,
+        "name": "Dog GPS",
+        "cat": 12,
+        "client_type": 29,
+        "define": "DOG_GPS_COLLAR_01",
+        "variationname": "South Paw"
+      },
+      "own": false
+    }
+  ]
+}
