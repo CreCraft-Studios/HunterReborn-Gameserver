@@ -108,7 +108,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
 
             HTTPSessionRequests httpRequest = new(session);
 
-            JsonNode? responseJson = await httpRequest.SendPostFormContentAsync("gameserver/session/harvest", new() {
+            Dictionary<string, string> data = new() {
                 {
                     "animal", JsonSerializer.Serialize(animal.ToJson())
                 },
@@ -127,7 +127,11 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
                 {
                     "animal_id", ((int)animal.GetAnimalId()).ToString()
                 }
-            });
+            };
+
+            GameManager.Get().logger.LogDebug($"[HarvestAnimal] Data getting sent: {String.Join(Environment.NewLine, data.Select(x=>$"{x.Key}: {x.Value}"))}");
+
+            JsonNode? responseJson = await httpRequest.SendPostFormContentAsync("gameserver/session/harvest", data);
             if (responseJson == null)
                 return false;
 
