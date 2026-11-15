@@ -277,9 +277,16 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
         }
 
         private static void SetInventory(JsonObject config, JsonObject APIResponse, GameManager manager, Profile.Builder builderProfile) {
+            JsonArray items = new JsonArray();
+
+            foreach (var item in APIResponse["items"]!.AsObject())
+            {
+                items.Add(item.Value!.DeepClone());
+            }
+
             JsonObject inven = new JsonObject {
-                ["items"] = APIResponse["items"]!.AsArray().DeepClone(),
-                ["infos"] = SetupItemInfo(APIResponse["items"]!.AsArray(), manager),
+                ["items"] = items,
+                ["infos"] = SetupItemInfo(items, manager),
                 ["active_services"] = new JsonObject {
                     ["STREAK_PROTECTION"] = (Utils.TimeExpired(APIResponse["streak_protection"]!.GetValue<long>())) ? 0 : 1,
                     ["UNLIMITED_FUEL"]= (Utils.TimeExpired(APIResponse["unlimited_fuel"]!.GetValue<long>())) ? 0 : 1,
@@ -289,7 +296,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
 
             config.Add("inventory", inven);
 
-            builderProfile.SetInventory(Inventory.Create(APIResponse["items"]!.AsArray()));
+            builderProfile.SetInventory(Inventory.Create(items));
         }
 
         private static JsonArray SetupItemInfo(JsonArray inventory, GameManager manager)
