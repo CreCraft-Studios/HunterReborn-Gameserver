@@ -38,6 +38,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                 SetBoostConfig(config, APISessionJson["inventory"]!.AsObject());
                 SetAccountInfo(config, APISessionJson!.AsObject(), builderProfile);
                 SetSpawnLicenseInfo(config, APISessionJson["licenses"]!.AsObject());
+
+                logger.LogDebug($"Json got: \n{APISessionJson["inventory"]}");
+
                 SetInventory(config, APISessionJson["inventory"]!.AsObject(), manager, builderProfile);
                 SetSkills(config, APISessionJson["levels"]!.AsObject());
 
