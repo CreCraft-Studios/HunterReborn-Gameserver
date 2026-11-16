@@ -182,8 +182,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                 //Spurs
                 case AnimalId.PHEASANT:
                     float tail = Utils.Round(this.animal.GetTail() / Utils.INCH);
-                    float spur_left = Utils.Round(this.animal.GetLeftSpur() / Utils.INCH);
-                    float spur_right = Utils.Round(this.animal.GetRightSpur() / Utils.INCH);
+                    float spur_left = Utils.Round((this.animal.GetLeftSpur() / 1000) / Utils.INCH);
+                    float spur_right = Utils.Round((this.animal.GetRightSpur() / 1000) / Utils.INCH);
                     this.score = Utils.Round(tail + spur_left + spur_right);
                     this.CalCss(this.score);
                     break;
@@ -193,8 +193,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                         break;
 
                     float turkey_weight = Utils.Round(this.animal.GetWeight() / Utils.POUNDS);
-                    float turkey_spur_left = Utils.Round(this.animal.GetLeftSpur() / Utils.INCH);
-                    float turkey_spur_right = Utils.Round(this.animal.GetRightSpur() / Utils.INCH);
+                    float turkey_spur_left = Utils.Round((this.animal.GetLeftSpur() / 1000) / Utils.INCH);
+                    float turkey_spur_right = Utils.Round((this.animal.GetRightSpur() / 1000) / Utils.INCH);
                     float beard = Utils.Round(this.animal.GetBeard() / Utils.INCH);
 
                     this.score = Utils.Round(turkey_weight + ((turkey_spur_left + turkey_spur_right) * 10) + (beard * 2));
@@ -214,6 +214,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
         private void CalCss(float score) {
             CSS css = GetCSSInfo(this.animal.GetAnimalId());
             this.css = (float)Math.Round(((score - css.minimum_score) / (css.maximum_score - css.minimum_score) * 100 * css.multiplier), 1);
+            float maxCss = ((css.maximum_score - css.minimum_score) / (css.maximum_score - css.minimum_score) * 100 * css.multiplier);
+            maxCss += 20f;
+            this.css = Math.Clamp(this.css, 0, maxCss);
         }
 
         private static CSS GetCSSInfo(AnimalId animalId) {
