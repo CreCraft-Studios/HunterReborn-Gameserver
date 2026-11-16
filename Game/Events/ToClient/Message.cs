@@ -17,7 +17,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events.ToClient
             {
                 ["text"]=message,
                 ["colour"]= colour,
-                ["destination"] = "http://127.0.0.1",//$"{AppConfig.config["config:avatar"]}{icon}",
+                ["destination"] = $"{AppConfig.config["config:icons"]}{icon}",
                 ["update"]=3,
                 ["timer"]=-1,
                 ["type"]=100
