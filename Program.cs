@@ -17,6 +17,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver
 
             builder.Services.AddSingleton<GameManager>();
             builder.Services.AddSingleton<HTTPRequests>();
+            builder.Services.AddHostedService<Cleanup>();
             AppConfig.config = builder.Configuration;
 
 

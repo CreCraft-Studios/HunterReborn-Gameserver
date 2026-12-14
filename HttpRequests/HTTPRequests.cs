@@ -23,6 +23,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                 HttpResponseMessage response = await client.PostAsync($"{AppConfig.config["Requests:backend_url"]}{path}", new FormUrlEncodedContent(data));
                 response.EnsureSuccessStatusCode();
 
+                if (response.StatusCode == System.Net.HttpStatusCode.NoContent)
+                    return new JsonObject();
+
                 string stringData = await response.Content.ReadAsStringAsync();
                 JsonNode? json = JsonNode.Parse(stringData);
 
