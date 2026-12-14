@@ -5,8 +5,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game
 {
     public class GameManager
     {
-        private readonly Dictionary<string, Session> SESSIONS = new();
-        private readonly Dictionary<string, string> PROFILES_TO_SESSIONS = new();
+        private readonly Dictionary<string, Session> SESSIONS = new(StringComparer.OrdinalIgnoreCase);
+        private readonly Dictionary<string, string> PROFILES_TO_SESSIONS = new(StringComparer.OrdinalIgnoreCase);
         public readonly Config configs = new Config();
 
         public readonly ILogger<GameManager> logger;
@@ -31,8 +31,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game
         }
 
         public Session? GetSession(string session_token) {
-
-            return this.SESSIONS.GetValueOrDefault(session_token);
+            return this.SESSIONS.GetValueOrDefault(session_token.ToUpper());
         }
 
         public Session? GetSessionFromProfile(Profile profile) {

@@ -188,6 +188,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
             private int top_palm_width = 0;
 
             private List<int> abnormals=new();
+            private List<int> crowns = new();
 
             public JsonObject ToJson() {
                 JsonObject json = new()
@@ -205,7 +206,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                     ["right_most_root_joint_pos_x"]=this.GetRightMostRootJointPosX(),
                     ["top_palm_length"]=this.GetTopPalmLength(),
                     ["top_palm_width"]=this.GetTopPalmWidth(),
-                    ["abnormals"]=new JsonArray(this.abnormals.Select(n=>(JsonNode?)JsonValue.Create(n)).ToArray())
+                    ["abnormals"]=new JsonArray(this.abnormals.Select(n=>(JsonNode?)JsonValue.Create(n)).ToArray()),
+                    ["crowns"]=new JsonArray(this.crowns.Select(n=>(JsonNode?)JsonValue.Create(n)).ToArray())
                 };
 
                 JsonArray array = new();
@@ -265,6 +267,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
             public void AddAbnormal(int length) => this.abnormals.Add(length);
             public void SetAbnormal(List<int> abnormals) => this.abnormals = abnormals;
             public List<int> GetAbnomalList() => this.abnormals;
+
+            public void AddCrown(int length) =>this.crowns.Add(length);
+            public void SetCrowns(List<int> crowns)=>this.crowns = crowns;
+            public List<int> GetCrownsList() => this.crowns;
         }
 
         public class Points {

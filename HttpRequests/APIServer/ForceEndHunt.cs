@@ -7,7 +7,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests.APIServer
     public class ForceEndHunt
     {
         public static async Task<IResult> Handle(HttpContext ctx, ILogger<ForceEndHunt> logger) {
-            string token = ctx.Request.Headers["Authorization"].FirstOrDefault();
+            /*string token = ctx.Request.Headers["Authorization"].FirstOrDefault();
             if (token == null)
             {
                 logger.LogCritical("Post request attempt to protected api endpoint. ForceEndHunt, no Authorization header found");
@@ -55,6 +55,11 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests.APIServer
             if (!CryptographicOperations.FixedTimeEquals(storedHashBytes, providedHashBytes))
             {
                 logger.LogCritical("Post request attempt to protected api endpoint. ForceEndHunt, passed other checks but had incorrect token value.");
+                return Results.Unauthorized();
+            }*/
+
+            if (Utils.IsAPIServerTokenNotVerified(ctx)) {
+                logger.LogWarning("ForceEndHunt has failed authentication");
                 return Results.Unauthorized();
             }
 

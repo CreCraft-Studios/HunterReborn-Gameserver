@@ -26,6 +26,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
             if (json == null)
                 return Utils.ReturnError();
 
+#if DEBUG
+            logger.LogDebug($"Json from client to heartbeat before given to event manager:\n{json.ToString()}");
+#endif
+
             JsonArray updates = new();
 
             if (json.ContainsKey("events")) {
@@ -43,6 +47,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                 }
             }
 
+            if (profile.NeedsToHandleUpdate())
+                profile.HandleUpdate(updates);
+
             JsonObject jsonResponse = new JsonObject
             {
                 ["updates"] = updates,
@@ -50,6 +57,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
             };
 
             string strJsonResponse = jsonResponse.ToJsonString();
+#if DEBUG
+            logger.LogDebug($"Returned updates response to client:\n{strJsonResponse}");
+#endif
             return Results.Content(strJsonResponse, "application/json");
         }
 

@@ -3,6 +3,7 @@
     public enum ItemType
     {
         ITEM=0,
-        DOG=1
+        DOG=1,
+        TREE_STAND=2
     }
 }

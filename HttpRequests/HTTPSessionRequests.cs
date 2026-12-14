@@ -1,5 +1,6 @@
 ﻿using CreCraftStudios.HunterReborn.Gameserver.Game;
 using System.Net;
+using System.Text.Json;
 using System.Text.Json.Nodes;
 
 namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
@@ -15,14 +16,14 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
 
         public override async Task<JsonNode?> SendPostFormContentAsync(string path, Dictionary<string, string> data)
         {
-            string test="";
+            string returnedData="";
             try
             {
                 HttpResponseMessage response = await this.client.PostAsync($"{AppConfig.config["Requests:backend_url"]}{path}", new FormUrlEncodedContent(data));
 
                 string stringData = await response.Content.ReadAsStringAsync();
                 Console.WriteLine($"Returned json {stringData}");
-                test = stringData;
+                returnedData = stringData;
                 JsonNode? json = null;
                 if (!string.IsNullOrWhiteSpace(stringData))
                 {
@@ -41,7 +42,14 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                 return json;
             }
             catch (Exception err) {
-                GameManager.Get().logger.LogError(err, $"Error with communication with API server with sessions.\nData: {test}");
+#if DEBUG
+                var encoded = new FormUrlEncodedContent(data);
+                string body = await encoded.ReadAsStringAsync();
+                string msg = $"Error with communication with API server with sessions.\nPath: {path}\nData sent: {body}\nReturned Data: {returnedData}";
+#else
+string msg=$"Error with communication with API server with sessions.\nPath: {path}\nReturned Data: {returnedData}";
+#endif
+                GameManager.Get().logger.LogError(err, msg);
                 return null;
             }
         }

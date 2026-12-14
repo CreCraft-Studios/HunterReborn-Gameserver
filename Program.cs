@@ -72,6 +72,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver
 
             var FEHLogger = app.Services.GetRequiredService<ILogger<ForceEndHunt>>();
             ForceEndHunt.Register(app, FEHLogger);
+
+            var AILogger = app.Services.GetRequiredService<ILogger<AddItem>>();
+            AddItem.Register(app, AILogger);
         }
     }
 }

@@ -66,7 +66,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
             Item item = inventory.GetItem(item_guid);
             item.SetDirection(dir_x, dir_y, dir_z);
             item.SetPosition(pos_x, pos_y, pos_z);
+
+#if DEBUG
             logger.LogDebug("[PlaceItem] Set item position and direction");
+#endif
             return true;
         }
     }

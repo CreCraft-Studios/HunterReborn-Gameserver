@@ -1,4 +1,5 @@
-﻿using CreCraftStudios.HunterReborn.Gameserver.HttpRequests;
+﻿using CreCraftStudios.HunterReborn.Gameserver.Enums;
+using CreCraftStudios.HunterReborn.Gameserver.HttpRequests;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 
@@ -30,7 +31,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
         private readonly object updateLock = new();
 
         public Task<bool> QueueUpdate(Session session) {
+#if DEBUG
             Console.WriteLine("Update queued");
+#endif
             lock (updateLock) {
                 if (this.needToUpdate)
                     return Task.FromResult(true);
@@ -43,7 +46,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
         }
 
         private async Task<bool> ProcessQueueUpdate(Session session) {
+#if DEBUG
             Console.WriteLine("Processing update");
+#endif
             try
             {
                 await Task.Delay(TimeSpan.FromSeconds(AppConfig.config.GetValue<int>("send_update_delay")));
@@ -53,21 +58,22 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
                 {
                     if (item.HasItemBeenEdited())
                     {
-                        requestData.Add(item.guid, item.ToJson());
-
-                        if (item.GetSlot() == 23)
-                        {
-                            Console.WriteLine($"Item {item.guid} json to be sent:\n{item.ToJson()}");
-                        }
+                        JsonObject json = item.ToJson();
+                        requestData.Add(item.guid, json);
+#if DEBUG
+                        GameManager.Get().logger.LogDebug($"[Inventory] Json to be sent for item:\n{json.ToString()}");
+#endif
                     }
                 }
 
                 if (requestData.Count == 0)
                     return true;
 
+#if DEBUG
                 Console.WriteLine("Sending update");
+#endif
                 HTTPSessionRequests request = new HTTPSessionRequests(session);
-                JsonNode? response = await request.SendPostFormContentAsync("gameserver/session/update_inventory", new() { { "inventory", requestData.ToString() } });
+                JsonNode? response = await request.SendPostFormContentAsync("gameserver/session/update_inventory", new() { { "inventory", JsonSerializer.Serialize(requestData) } });
                 if (response == null)
                     return false;
 
@@ -108,8 +114,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
             Inventory inventory = new Inventory();
 
             foreach (JsonObject obj in json) {
-                
-                if (!obj.ContainsKey("item_id") || !obj.ContainsKey("guid"))
+
+                if (Utils.IsJsonKeyValueNotValid<int>(obj, "item_id") || Utils.IsJsonKeyValueNotValid<string>(obj, "guid"))
                     throw new JsonException("Inventory doesn't contain item_id or guid");
 
                 int item_id = obj["item_id"]!.GetValue<int>();

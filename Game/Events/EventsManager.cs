@@ -26,6 +26,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
             Register(new AnimalInfo());//7
             Register(new SetItemSlot());//8
             Register(new AnimalScoreInfo());//22
+            Register(new EditItemMetaData());//23
             Register(new PlaceItem());//25
         }
 
@@ -34,6 +35,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
             {
                 if (EVENTS.ContainsKey(event_id))
                 {
+#if DEBUG
+                    logger.LogDebug($"Event id: {event_id} has json data:\n{json}");
+#endif
                     bool h = await EVENTS[event_id].Handle(profile, json, updates);
                     if (!h)
                     {
@@ -47,9 +51,6 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
                     if (event_id != 101 && event_id != 11 && event_id != 21)
                         logger.LogDebug($"Event id {event_id} doesn't have a handler. Data sent: \n\n{json}");
                 }
-
-                if (profile.NeedsToHandleUpdate())
-                    profile.HandleUpdate(updates);
 
                 return true;
             }

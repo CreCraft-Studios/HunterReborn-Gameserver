@@ -1,4 +1,6 @@
-﻿using System.Text.Json.Nodes;
+﻿using CreCraftStudios.HunterReborn.Gameserver.Enums;
+using System.Text.Json;
+using System.Text.Json.Nodes;
 
 namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
 {
@@ -11,6 +13,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
         public readonly string guid;
 
         private int? units;
+
+        private HashSet<string> extraDataToRemove = new();
+        private HashSet<string> metadataToRemove = new();
 
         private JsonObject metadata = new();
         private JsonObject? direction = null;
@@ -40,6 +45,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
             };
 
             this.slot = 23;
+            this.extraDataToRemove.Remove("direction");
         }
 
         public void SetPosition(int x, int y, int z)
@@ -52,16 +58,24 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
             };
 
             this.slot = 23;
+
+            this.extraDataToRemove.Remove("position");
         }
 
         public void ClearPosition() {
             this.slot = -1;
             this.position = null;
+            this.extraDataToRemove.Add("position");
         }
 
         public void ClearDirection() {
             this.slot = -1;
             this.direction = null;
+            this.extraDataToRemove.Add("direction");
+        }
+
+        public void AddClearData(string value) {
+            this.extraDataToRemove.Add(value);
         }
 
         public void SetSlot(int slot) => this.slot = slot;
@@ -77,8 +91,19 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
 
         public void SetMetaData(JsonObject metadata) =>this.metadata = metadata;
 
+        public void AddMetaData(string key, dynamic value) {
+            this.metadata[key] = value;
+            this.metadataToRemove.Remove(key);
+        }
+
+        public void RemoveMetaData(string key) {
+            this.metadata.Remove(key);
+            this.metadataToRemove.Add(key);
+        }
+
         public void ClearUpdate() {
             this.beenEdited = false;
+            this.extraDataToRemove.Clear();
         }
 
         public void MarkForUpdate() => this.beenEdited = true;
@@ -109,15 +134,21 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
             };
 
             if (this.position != null)
+            {
                 j.Add("position", this.position.DeepClone());
-            else j.Add("remove_position", true);
+            }
 
             if (this.direction != null)
                 j.Add("direction", this.direction.DeepClone());
-            else j.Add("remove_direction", true);
 
             if (this.slot > -1)
                 j.Add("slot", this.slot);
+
+            if (this.extraDataToRemove.Count > 0)
+                j.Add("remove", JsonSerializer.SerializeToNode(this.extraDataToRemove)!.AsArray());
+
+            if (this.metadataToRemove.Count > 0)
+                j.Add("remove_metadata", JsonSerializer.SerializeToNode(this.metadataToRemove)!.AsArray());
 
             return j;
         }

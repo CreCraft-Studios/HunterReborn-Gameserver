@@ -13,6 +13,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
 
         public override async Task<bool> Handle(Profile profile, JsonObject json, JsonArray updates)
         {
+#if DEBUG
+            GameManager.Get().logger.LogDebug($"[AnimalScoreInfo] Json data for animal: \n\n{json}");
+#endif
+
             Session session = GameManager.Get().GetSessionFromProfile(profile);
             if (session == null)
                 return false;
@@ -121,6 +125,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
 
             if (jsonAntler["abnormals"] is JsonArray _abnormals)
                 antler.SetAbnormal(_abnormals.Select(n => n!["length"]!.GetValue<int>()).ToList());
+
+            if (jsonAntler["crowns"] is JsonArray _crowns)
+                antler.SetCrowns(_crowns.Select(n => n!["length"]!.GetValue<int>()).ToList());
 
             if (jsonAntler["points"] is JsonArray _points)
                 this.GeneratePoints(antler, _points);

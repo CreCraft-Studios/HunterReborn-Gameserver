@@ -1,5 +1,6 @@
 ﻿using CreCraftStudios.HunterReborn.Gameserver.Enums;
 using CreCraftStudios.HunterReborn.Gameserver.Game.Animals;
+using CreCraftStudios.HunterReborn.Gameserver.Game.Events.ToClient;
 using CreCraftStudios.HunterReborn.Gameserver.Game.Player;
 using System.Text.Json.Nodes;
 
@@ -13,7 +14,25 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
         {
             int player_x, player_y, player_z, x, y, z, organ_1, organ_2, animal_state, player_pose, weapon_id, scope_id, ammo_id, distance_cms, individual;
 
-            if (json["ammunition_id"] is not JsonValue _ammo_id || !_ammo_id.TryGetValue<int>(out ammo_id)) {
+            if (Utils.IsJsonKeyValueNotValid<int>(json, "ammunition_id", out ammo_id) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "animal_state", out animal_state) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "distance_cms", out distance_cms) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "organ1", out organ_1) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "organ2", out organ_2) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "player_x", out player_x) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "player_y", out player_y) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "player_z", out player_z) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "pose", out player_pose) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "scope_id", out scope_id) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "weapon_id", out weapon_id) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "x", out x) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "y", out y) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "z", out z) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "individual", out individual) ||
+                Utils.IsJsonKeyValueNotValid<int>(json, "species"))
+                return false;
+
+            /*if (json["ammunition_id"] is not JsonValue _ammo_id || !_ammo_id.TryGetValue<int>(out ammo_id)) {
                 Console.WriteLine("No ammunition_id provided for AnimalShot event");
                 return false;
             }
@@ -104,14 +123,33 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
             if (json["species"] is not JsonValue _species || !_species.TryGetValue<int>(out int _)) {
                 Console.WriteLine("No species provided for AnimalShot event");
                 return false;
-            }
+            }*/
 
             Session session = GameManager.Get().GetSessionFromProfile(profile);
             Animal animal = (session.DoesAnimalExist(individual) ? session.GetAnimal(individual) : new(individual));
             //For some reason on this event the client gives the species id +1 value of it's actual id. So we need to -1 one to give it the correct id
             animal.SetAnimalId((AnimalId)((json["species"]!.GetValue<int>()) - 1));
-            ShotInfo shot = new(player_x, player_y, player_z, x, y, z, organ_2, organ_2, animal_state, player_pose, weapon_id, scope_id, ammo_id, distance_cms);
+            ShotInfo shot = new(player_x, player_y, player_z, x, y, z, organ_1, organ_2, animal_state, player_pose, weapon_id, scope_id, ammo_id, distance_cms);
             animal.AddShotInfo(shot);
+
+            //After some test animal state 16 appears to be when running from the jeep
+            if (json["animal_state"].GetValue<int>() == 16)
+                animal.Disqualifiy();
+
+            //Disqualifiy this animal after getting shot with wrong ammo
+            JsonArray ethical = GameManager.Get().configs.GetEthical()[((int)animal.GetAnimalId()).ToString()].AsArray();
+            if (!ethical.Any(x => (int?)x == ammo_id) && !animal.IsDisqualified())
+            {
+                animal.Disqualifiy();
+
+                string[] messages = new string[] {
+                    "Oi! Wrong ammo, mate. That animal deserves better than whatever you just shoved down the barrel.",
+                    "Listen here, champ. We talked about using the RIGHT ammo for the RIGHT animal. What part of that was confusing?",
+                    "Oi! What do you think you're doing using that ammo on this animal? Use the right ammunition next time!"
+                };
+                Random rand = new();
+                Message.SendMessage(messages[rand.Next(0,3)], Message.Icons.DOC, updates);
+            }
 
             return true;
         }

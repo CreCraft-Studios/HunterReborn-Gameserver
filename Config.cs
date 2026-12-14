@@ -1,4 +1,5 @@
 ﻿using CreCraftStudios.HunterReborn.Gameserver.Enums;
+using CreCraftStudios.HunterReborn.Gameserver.Game;
 using System.Text.Json.Nodes;
 
 namespace CreCraftStudios.HunterReborn.Gameserver
@@ -13,6 +14,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver
 
         private JsonObject json;
 
+        private readonly JsonObject ethical;
+
         public Config() {
             try
             {
@@ -22,15 +25,17 @@ namespace CreCraftStudios.HunterReborn.Gameserver
                 this.LoadItemInfos(this.LoadJson("Configs/item_infos.json"));
 
                 JsonObject config = this.LoadJson("Configs/config.json");
-                JsonObject ethical = this.LoadJson("Configs/Animals/ethical.json");
                 JsonObject senses = this.LoadJson("Configs/Animals/senses.json");
+                JsonObject ethical_list = this.LoadJson("Configs/Animals/ethical_list.json");
                 JsonObject species = this.LoadJson("Configs/Animals/species.json");
                 JsonObject locs = this.LoadJson("Configs/Locations/locations.json");
                 JsonObject dog_skills = this.LoadJson("Configs/Skills/dog_skills.json");
                 JsonObject localization = this.LoadJson("Configs/localization.json");
                 JsonObject collectables = this.LoadJson("Configs/collectables.json");
-                JsonObject stats = this.LoadJson("Configs/stats_temp.json");
+                JsonObject stats = this.LoadJson("Configs/user_stats.json");
                 JsonObject achievements = this.LoadJson("Configs/achievements.json");
+
+                this.ethical = this.LoadJson("Configs/Animals/ethical.json");
 
                 JsonObject shop = new JsonObject {
                     ["ingame_store"] = new JsonArray() {
@@ -49,10 +54,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver
                 };
                 
 
-                this.json = this.MergeJsonObjects(config, ethical, senses, species, locs, dog_skills, shop, boost, localization, collectables, stats, achievements);
+                this.json = this.MergeJsonObjects(config, ethical_list, senses, species, locs, dog_skills, shop, boost, localization, collectables, stats, achievements);
             }
             catch (IOException err) { 
-                Console.WriteLine($"Error with loading configs.\n{err.ToString()}");
+                GameManager.Get().logger.LogError(err, "Error with loading configs.");
             }
         }
 
@@ -70,6 +75,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver
 
         public JsonObject GetJsonConfig() {
             return this.json.DeepClone()!.AsObject();
+        }
+
+        public JsonObject GetEthical() {
+            return this.ethical;
         }
 
         private JsonObject LoadJson(string file) { 

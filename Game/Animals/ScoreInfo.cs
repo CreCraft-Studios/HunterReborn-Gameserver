@@ -115,20 +115,35 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                     this.CalCss(this.score);
                     break;
 
+                case AnimalId.RED_DEER:
+                    if (this.animal.IsFemale())
+                        break;
+
+                    this.score = RedDeerScore.GetScore(this);
+                    this.CalCss(this.score);
+                    break;
+
+                case AnimalId.ROOSEVELT_ELK:
+                    if (this.animal.IsFemale())
+                        break;
+
+                    this.score = RooseveltElkScore.GetScore(this);
+                    this.CalCss(this.score);
+                    break;
+
+                case AnimalId.RUSA_DEER:
+                case AnimalId.SAMBAR_DEER:
+                    if (this.animal.IsFemale())
+                        break;
+
+                    this.score = RusaDeerScore.GetScore(this);
+                    this.CalCss(this.score);
+                    break;
+
 
                 //Tusks
                 case AnimalId.WILD_BOAR:
                 case AnimalId.FERAL_HOG:
-                    /*if (this.animal.IsFemale())
-                        break;
-
-                    if (this.animal.GetLeftAntler().GetPoints().Count < 1 || this.animal.GetRightAntler().GetPoints().Count < 1) {
-                        Console.WriteLine($"Animnal {this.animal.GetAnimalId()} with indiv {this.animal.individualId} has no points on antlers");
-                        this.score = 0;
-                        this.scoreText = "Error with score";
-                        break;
-                    }*/
-
                     float t1_left_length = Utils.Round(this.animal.GetLeftAntler().GetPoints().Get(0).GetLength() / Utils.INCH);
                     float t1_right_length = Utils.Round(this.animal.GetRightAntler().GetPoints().Get(0).GetLength() / Utils.INCH);
                     float t2_left_circ = Utils.Round(this.animal.GetLeftAntler().GetCircumferenceH1() / Utils.INCH);
@@ -152,7 +167,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                 case AnimalId.ARCTIC_FOX:
                 case AnimalId.COYOTE:
                 case AnimalId.RED_FOX:
-                    float weight_pounds = Utils.Round(this.animal.GetWeight() / Utils.POUNDS);
+                case AnimalId.WEREWOLF:
+                case AnimalId.WENDIGO:
+                    float weight_pounds = Utils.Round((float)this.animal.GetWeight() / Utils.POUNDS);
                     this.score = weight_pounds;
                     this.CalCss(this.score);
                     break;
@@ -174,7 +191,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                 case AnimalId.SNOWSHOE_HARE:
                 case AnimalId.WILLOW_PTARMIGAN:
                 case AnimalId.WOOD_GROUSE:
-                    float weight = Utils.Round(this.animal.GetWeight() / 1000);
+                case AnimalId.WHITE_TAILED_PTARMIGAN:
+                    float weight = Utils.Round((float)this.animal.GetWeight() / 1000f);
                     this.score= weight;
                     this.CalCss(this.score);
                     break;
@@ -182,8 +200,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                 //Spurs
                 case AnimalId.PHEASANT:
                     float tail = Utils.Round(this.animal.GetTail() / Utils.INCH);
-                    float spur_left = Utils.Round((this.animal.GetLeftSpur() / 1000) / Utils.INCH);
-                    float spur_right = Utils.Round((this.animal.GetRightSpur() / 1000) / Utils.INCH);
+                    float spur_left = Utils.Round((this.animal.GetLeftSpur() / 1000f) / Utils.INCH);
+                    float spur_right = Utils.Round((this.animal.GetRightSpur() / 1000f) / Utils.INCH);
                     this.score = Utils.Round(tail + spur_left + spur_right);
                     this.CalCss(this.score);
                     break;
@@ -193,8 +211,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals
                         break;
 
                     float turkey_weight = Utils.Round(this.animal.GetWeight() / Utils.POUNDS);
-                    float turkey_spur_left = Utils.Round((this.animal.GetLeftSpur() / 1000) / Utils.INCH);
-                    float turkey_spur_right = Utils.Round((this.animal.GetRightSpur() / 1000) / Utils.INCH);
+                    float turkey_spur_left = Utils.Round((this.animal.GetLeftSpur() / 1000f) / Utils.INCH);
+                    float turkey_spur_right = Utils.Round((this.animal.GetRightSpur() / 1000f) / Utils.INCH);
                     float beard = Utils.Round(this.animal.GetBeard() / Utils.INCH);
 
                     this.score = Utils.Round(turkey_weight + ((turkey_spur_left + turkey_spur_right) * 10) + (beard * 2));

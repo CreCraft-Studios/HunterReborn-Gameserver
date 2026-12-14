@@ -7,8 +7,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Animals.Scoring
         public static float GetScore(ScoreInfo info) {
             Animal animal = info.GetAnimal();
 
-            float left_lng_horn = Utils.Round(animal.GetLeftAntler().GetPoints().Get(0).GetLength() / 10);
-            float right_lng_horn = Utils.Round(animal.GetRightAntler().GetPoints().Get(0).GetLength() / 10);
+            float left_lng_horn = Utils.Round(animal.GetLeftAntler().GetPoints().Get(0).GetLength() / 1000);
+            float right_lng_horn = Utils.Round(animal.GetRightAntler().GetPoints().Get(0).GetLength() / 1000);
             float horn_avg = Utils.Round((left_lng_horn + right_lng_horn) / 2);
 
             float left_cir = Utils.Round(animal.GetLeftAntler().GetCircumferenceH1() / 10);

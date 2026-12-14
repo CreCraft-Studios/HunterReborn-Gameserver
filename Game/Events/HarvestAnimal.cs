@@ -116,7 +116,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
                     "score", animal.GetScoreInfo().GetScore().ToString(CultureInfo.InvariantCulture)
                 },
                 {
-                    "type", animal.GetScoreInfo().GetScoreType()
+                    "type", animal.GetScoreInfo().GetScoreType().Replace("(", "").Replace(")", "")
                 },
                 {
                     "css", animal.GetScoreInfo().GetCSS().ToString(CultureInfo.InvariantCulture)
@@ -129,7 +129,9 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
                 }
             };
 
+#if DEBUG
             GameManager.Get().logger.LogDebug($"[HarvestAnimal] Data getting sent: {String.Join(Environment.NewLine, data.Select(x=>$"{x.Key}: {x.Value}"))}");
+#endif
 
             JsonNode? responseJson = await httpRequest.SendPostFormContentAsync("gameserver/session/harvest", data);
             if (responseJson == null)

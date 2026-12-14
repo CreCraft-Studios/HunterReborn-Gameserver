@@ -15,7 +15,12 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Events
 
             //No point in performing an update if the item's GUID is null.
             //If it's value is 0-3 then don't perform an update as these are the default free ammo the player always get's supplied with
-            if (string.IsNullOrEmpty(item_guid) || item_guid == "0" || item_guid == "1" || item_guid == "2" || item_guid == "3")
+            if (string.IsNullOrEmpty(item_guid) ||
+                item_guid == "0" ||
+                item_guid == "1" ||
+                item_guid == "2" ||
+                item_guid == "3" ||
+                item_guid=="4")
                 return true;
 
             int? qty = json["quantity"]?.GetValue<int>();

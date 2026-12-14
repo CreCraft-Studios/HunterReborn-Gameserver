@@ -1,0 +1,782 @@
+{
+  "user_stats": {
+    "achievement_stats": [
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 0,
+        "value": 1000,
+        "id": 0
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 1,
+        "value": 1000,
+        "id": 1
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 2,
+        "value": 1000,
+        "id": 2
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 3,
+        "value": 1000,
+        "id": 3
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 4,
+        "value": 1000,
+        "id": 4
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 5,
+        "value": 1000,
+        "id": 5
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 6,
+        "value": 1000,
+        "id": 6
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 7,
+        "value": 1000,
+        "id": 7
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 8,
+        "value": 1000,
+        "id": 8
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 9,
+        "value": 1000,
+        "id": 9
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 10,
+        "value": 1000,
+        "id": 10
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 11,
+        "value": 1000,
+        "id": 11
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 12,
+        "value": 1000,
+        "id": 12
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 2,
+        "value": 1000,
+        "id": 15
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 6,
+        "value": 1000,
+        "id": 19
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 7,
+        "value": 1000,
+        "id": 20
+      },
+      {
+        "triggers": {},
+        "category_id": 2,
+        "group_id": 0,
+        "value": 1000,
+        "id": 25
+      },
+      {
+        "triggers": {},
+        "category_id": 2,
+        "group_id": 1,
+        "value": 1000,
+        "id": 26
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 13,
+        "value": 1000,
+        "id": 28
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 14,
+        "value": 1000,
+        "id": 33
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 15,
+        "value": 1000,
+        "id": 34
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 26,
+        "value": 1000,
+        "id": 45
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 17,
+        "value": 1000,
+        "id": 47
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 18,
+        "value": 1000,
+        "id": 52
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 32,
+        "value": 1000,
+        "id": 53
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 19,
+        "value": 1000,
+        "id": 58
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 20,
+        "value": 1000,
+        "id": 60
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 38,
+        "value": 1000,
+        "id": 61
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 21,
+        "value": 1000,
+        "id": 66
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 22,
+        "value": 1000,
+        "id": 69
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 24,
+        "value": 1000,
+        "id": 75
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 25,
+        "value": 1000,
+        "id": 76
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 26,
+        "value": 1000,
+        "id": 77
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 27,
+        "value": 1000,
+        "id": 78
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 62,
+        "value": 1000,
+        "id": 96
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 32,
+        "value": 1000,
+        "id": 107
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 33,
+        "value": 1000,
+        "id": 108
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 37,
+        "value": 1000,
+        "id": 112
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 38,
+        "value": 1000,
+        "id": 113
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 78,
+        "value": 1000,
+        "id": 120
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 81,
+        "value": 1000,
+        "id": 122
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 87,
+        "value": 1000,
+        "id": 130
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 92,
+        "value": 1000,
+        "id": 134
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 93,
+        "value": 1000,
+        "id": 135
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 94,
+        "value": 1000,
+        "id": 136
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 100,
+        "value": 1000,
+        "id": 142
+      },
+      {
+        "triggers": {},
+        "category_id": 1,
+        "group_id": 101,
+        "value": 1000,
+        "id": 143
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 105,
+        "value": 1000,
+        "id": 147
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 123,
+        "value": 1000,
+        "id": 168
+      },
+      {
+        "triggers": {},
+        "category_id": 4,
+        "group_id": 127,
+        "value": 1000,
+        "id": 169
+      },
+      {
+        "triggers": {},
+        "category_id": 4,
+        "group_id": 128,
+        "value": 1000,
+        "id": 170
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 132,
+        "value": 1000,
+        "id": 175
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 133,
+        "value": 1000,
+        "id": 176
+      },
+      {
+        "triggers": {},
+        "category_id": 0,
+        "group_id": 135,
+        "value": 1000,
+        "id": 178
+      }
+    ],
+    "first_time": 0,
+	"duration": 0,
+	"bust_through_score": null,
+	"lane_bandit_score": null,
+	"daily_missions": {
+	  "1": {
+		"days": 22
+	  },
+	  "2": {
+		"days": 1
+	  },
+	  "3": {
+		"days": 0
+	  }
+	},
+    "user_stats": {
+      "distance": 0,
+      "weapon": {
+        "5": {
+          "10": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        },
+        "9": {
+          "14": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          },
+          "69": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          },
+          "113": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        },
+        "129": {
+          "975": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        },
+        "257": {
+          "14": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          },
+          "69": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          },
+          "113": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        },
+        "297": {
+          "298": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        },
+        "369": {
+          "370": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        },
+        "416": {
+          "128": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        },
+        "614": {
+          "10": {
+            "ethical_kills": 1000,
+            "hits": 1000,
+            "misses": 1000,
+            "kills": 1000,
+            "distance": 1000
+          }
+        }
+      },
+      "animal": {
+        "0": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "1": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "2": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "3": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "4": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "5": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "6": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "7": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "8": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "9": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "10": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "11": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "12": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "13": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "14": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "16": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "17": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "18": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "19": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "20": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "21": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "23": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "24": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "25": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "26": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "28": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "30": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "34": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "35": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "36": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "37": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "38": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "39": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "40": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "41": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "42": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "43": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "44": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "45": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "46": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "47": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "49": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "52": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "54": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "55": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        },
+        "57": {
+          "ethical_kills": 1000,
+          "tracks": 1000,
+          "kills": 1000,
+          "spots": 1000
+        }
+      }
+    }
+  }
+}

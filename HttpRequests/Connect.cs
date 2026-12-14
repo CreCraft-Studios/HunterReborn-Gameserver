@@ -31,6 +31,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
 
             JsonObject config = manager.configs.GetJsonConfig();
 
+#if DEBUG
+            logger.LogDebug($"JSON from API server with connect:\n{APISessionJson.ToString()}");
+#endif
+
             try
             {
                 SetExpedition(config, APISessionJson!["game_session"]!.AsObject());
@@ -39,12 +43,15 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                 SetAccountInfo(config, APISessionJson!.AsObject(), builderProfile);
                 SetSpawnLicenseInfo(config, APISessionJson["licenses"]!.AsObject());
 
-                logger.LogDebug($"Json got: \n{APISessionJson["inventory"]}");
+#if DEBUG
+                logger.LogDebug($"JSON data that API server responded with: \n{APISessionJson["inventory"]}");
+#endif
 
-                SetInventory(config, APISessionJson["inventory"]!.AsObject(), manager, builderProfile);
+                ReserveId reserveId = (ReserveId)APISessionJson["game_session"]!["reserve"]!.GetValue<int>();
+                SetInventory(config, APISessionJson["inventory"]!.AsObject(), manager, builderProfile, reserveId);
                 SetSkills(config, APISessionJson["levels"]!.AsObject());
 
-                JsonObject spawns = manager.configs.GetReserveSpawn((ReserveId)APISessionJson["game_session"]!["reserve"]!.GetValue<int>());
+                JsonObject spawns = manager.configs.GetReserveSpawn(reserveId);
 
                 config.Add("err", 0);
                 config.Add("populations", spawns!["populations"]!.DeepClone());
@@ -71,7 +78,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                                           ["z"]= 7918
                             }
                         },
-                        ["species"]=9,
+                        ["species"]=43,
                         ["spawn_map_id"]=7
                     }
                 });*/
@@ -88,11 +95,10 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                     if (!Enum.TryParse<AnimalId>(obj!["animal"]!.GetValue<string>(), true, out animal) || !Enum.IsDefined(animal))
                         continue;
 
-                    JsonArray ethical = config["ethical"]!.AsArray()[Animals.GetAnimalIdIndex(animal)]!.AsArray();
                     JsonObject ammo = new JsonObject
                     {
                         ["species_id"] = ((int)animal).ToString(),
-                        ["ammo"] = ethical.DeepClone()
+                        ["ammo"] = manager.configs.GetEthical()[((int)animal).ToString()].DeepClone()
                     };
                     species_ammo.Add(ammo);
                 }
@@ -102,9 +108,13 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
                 var finalJson = JsonSerializer.Serialize(config, options);
 
                 Profile profile = builderProfile.Build();
-                Session session = new(huntSessionToken, APISessionJson["server"]!["token"]!.GetValue<string>(), (ReserveId)Enum.GetValues<ReserveId>().GetValue(APISessionJson!["game_session"]!.AsObject()!["reserve"].GetValue<int>()), profile);
+                Session session = new(huntSessionToken, APISessionJson["server"]!["token"]!.GetValue<string>(), reserveId, profile);
 
                 manager.RegisterSession(session);
+
+#if DEBUG
+                manager.logger.LogDebug($"[Connect] JSON Connect response:\n\n{finalJson}");
+#endif
 
                 return Results.Content(finalJson, "application/json");
             }
@@ -279,7 +289,7 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
             config.Add("spawn_licenses", lic);
         }
 
-        private static void SetInventory(JsonObject config, JsonObject APIResponse, GameManager manager, Profile.Builder builderProfile) {
+        private static void SetInventory(JsonObject config, JsonObject APIResponse, GameManager manager, Profile.Builder builderProfile, ReserveId reserveId) {
             JsonArray items = new JsonArray();
 
             foreach (var item in APIResponse["items"]!.AsObject())
@@ -298,7 +308,6 @@ namespace CreCraftStudios.HunterReborn.Gameserver.HttpRequests
             };
 
             config.Add("inventory", inven);
-
             builderProfile.SetInventory(Inventory.Create(items));
         }
 

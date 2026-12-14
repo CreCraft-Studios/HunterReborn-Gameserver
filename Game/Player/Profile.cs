@@ -1,5 +1,4 @@
-﻿using System.Runtime.CompilerServices;
-using System.Text.Json.Nodes;
+﻿using System.Text.Json.Nodes;
 
 namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
 {
@@ -20,6 +19,8 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
 
         private readonly TimeSpan timeout = TimeSpan.FromSeconds(AppConfig.config.GetValue<long>("config:ping_timeout"));
         private bool timeEnded;
+
+        private readonly JsonArray updates = new();
 
         private Profile(string UUID, int USER_ID, string HOSTNAME, string USERNAME, Inventory inventory) { 
             this.gmsBalance = 0;
@@ -82,16 +83,33 @@ namespace CreCraftStudios.HunterReborn.Gameserver.Game.Player
             }
         }
 
-        public bool NeedsToHandleUpdate() => this.needsToHandleUpdate;
+        public bool NeedsToHandleUpdate() =>this.needsToHandleUpdate;
 
-        public void HandleUpdate(JsonArray updates) {
-            updates.Add(new JsonObject
+        public void HandleUpdate(JsonArray _updates) {
+            GameManager.Get().logger.LogDebug("Perform updates");
+            _updates.Add(new JsonObject
             {
                 ["amount"]=this.gmsBalance,
                 ["type"]="gm",
                 ["update"]=15
             });
+            foreach (var item in this.updates)
+            {
+#if DEBUG
+                GameManager.Get().logger.LogDebug($"Adding update to be sent to client: {item?.ToString()}");
+#endif
+                _updates.Add(item?.DeepClone());
+            }
+            this.updates.Clear();
             this.needsToHandleUpdate = false;
+        }
+
+        public void AddUpdate(JsonObject json) {
+#if DEBUG
+            GameManager.Get().logger.LogDebug($"Manual update to be added: {json.ToString()}");
+#endif
+            this.updates.Add(json);
+            this.needsToHandleUpdate= true;
         }
 
         public void SetGms(int balance) { 
